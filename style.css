@@ -44,7 +44,7 @@ Version:	1.0
 .preloader-spinner {
     -webkit-animation: 1s ease-out 0s normal none infinite running pulsate;
     animation: 1s ease-out 0s normal none infinite running pulsate;
-    border: 5px solid #EF4A81;
+    border: 5px solid #006DFE;
     border-radius: 40px;
     display: block;
     height: 60px;
@@ -149,7 +149,7 @@ Version:	1.0
 	cursor:pointer;
 }
 .color-plate span.color1{
-	background:#EF4A81;
+	background:#006DFE;
 }
 .color-plate span.color2{
 	background:#FF7979;
@@ -173,7 +173,7 @@ Version:	1.0
 	width: 40px;
 	line-height: 40px;
 	background: transparent;
-	background: #EF4A81;
+	background: #006DFE;
 	border-radius: 3px;
 	font-size: 19px;
 	-webkit-transition: all 500ms ease;
@@ -266,7 +266,7 @@ Version:	1.0
 	color:#777;
 }
 .site-header .social-contact ul li a:hover{
-	color:#EF4A81;
+	color:#006DFE;
 }
 /* Main Menu */
 .site-header .main-menu {
@@ -276,7 +276,7 @@ Version:	1.0
 	position:relative;
 }
 .site-header .button {
-	color: #EF4A81;
+	color: #006DFE;
 	border-radius: 30px;
 	padding: 10px 30px;
 	border-radius: 3px;
@@ -294,12 +294,12 @@ Version:	1.0
 	top:0;
 	height:100%;
 	width:100%;
-	background:#EF4A81;
+	background:#006DFE;
 	z-index:-1;
 	opacity:0.2;
 }
 .site-header .button:hover{
-	background:#EF4A81;
+	background:#006DFE;
 	color:#fff;
 }
 .site-header .navigation {
@@ -327,7 +327,7 @@ Version:	1.0
 	bottom: 50%;
 	height: 34px;
 	width:0%;
-	background: #EF4A81;
+	background: #006DFE;
 	margin-bottom: -17px;
 	opacity:0;
 	visibility:hidden;
@@ -398,7 +398,7 @@ Version:	1.0
 	background-repeat: no-repeat;
 	background-color: #fff;
 	position:relative;
-	background: linear-gradient(45deg,#EF4A81,#1407b3);
+	background: linear-gradient(45deg,#006DFE,#1407b3);
 }
 .hero-header-content {
 	padding: 124px 0;
@@ -448,12 +448,12 @@ Version:	1.0
 }
 .hero-header .btn:hover{
 	background:#fff;
-	color:#EF4A81 !important;
+	color:#006DFE !important;
 	border-color:transparent;
 }
 .hero-header .btn.primary{
 	background:#fff;
-	color:#EF4A81 !important;
+	color:#006DFE !important;
 	border-color:transparent;
 }
 .hero-header .btn:before{
@@ -560,7 +560,7 @@ Version:	1.0
 }
 .home-v3 .owl-carousel .owl-nav div:hover{
 	background:#fff;
-	color:#EF4A81;
+	color:#006DFE;
 	border-color:transparent;
 }
 .home-v3 .owl-carousel .owl-controls .owl-nav .owl-prev{
@@ -628,14 +628,14 @@ Version:	1.0
 	line-height: 60px;
 	text-align: center;
 	border-radius: 3px;
-	background: #EF4A811c;
-	color: #EF4A81;
+	background: #006DFE1c;
+	color: #006DFE;
 	-webkit-transition:all 0.4s ease;
 	-moz-transition:all 0.4s ease;
 	transition:all 0.4s ease;
 }
 .work .single-work:hover .serial span{
-	background:#EF4A81;
+	background:#006DFE;
 	color:#fff;
 }
 .work .single-work h3 {
@@ -663,7 +663,7 @@ Version:	1.0
 	transform: translateY(-50%);
 }
 .services-area .short-title{
-	color:#EF4A81;
+	color:#006DFE;
 }
 .services-area .main-title {
 	margin: 15px 0 30px 0;
@@ -695,7 +695,7 @@ Version:	1.0
 ===============================*/
 .product-counter-section{
 	padding:100px 0px;
-	background: linear-gradient(45deg,#EF4A81,#1407b3);
+	background: linear-gradient(45deg,#006DFE,#1407b3);
 }
 .product-counter-section.overlay:before{
 	background:#2889e4;
@@ -772,7 +772,7 @@ Version:	1.0
 }
 .pricing-table .single-table .popular {
 	color: #fff;
-	background: #EF4A81;
+	background: #006DFE;
 	display: inline-block;
 	padding: 5px 70px;
 	position: absolute;
@@ -897,7 +897,7 @@ Version:	1.0
 }
 .faq-section .simple-card .btn-link:hover{
 	text-decoration:none;
-	color:#EF4A81;
+	color:#006DFE;
 }
 /*=============================
 	End FAQ Area CSS
@@ -954,7 +954,7 @@ Version:	1.0
 	color:#2C2D3F;
 }
 .blog .single-news .news-body h2:hover a{
-	color:#EF4A81;
+	color:#006DFE;
 }
 .blog .single-news .news-content p {
 	font-weight: 400;
@@ -998,7 +998,7 @@ Version:	1.0
 	bottom: -1px;
 	height: 100%;
 	width: 3px;
-	background: #EF4A81;
+	background: #006DFE;
 }
 .main-sidebar .single-widget:last-child{
 	margin:0;
@@ -1045,7 +1045,7 @@ Version:	1.0
 	padding:0;
 }
 .main-sidebar .search .button:hover {
-	background:#EF4A81;
+	background:#006DFE;
 	color:#fff;
 }
 /* Category List */
@@ -1068,7 +1068,7 @@ Version:	1.0
 	font-weight: 500;
 }
 .main-sidebar .categor-list li a:hover{
-	color:#EF4A81;
+	color:#006DFE;
 	padding-left:7px;
 }
 .main-sidebar .categor-list li a i {
@@ -1125,7 +1125,7 @@ Version:	1.0
 	margin-top: 0;
 }
 .main-sidebar .single-post .content h5 a:hover{
-	color:#EF4A81;
+	color:#006DFE;
 }
 .main-sidebar .single-post .content .comment{}
 .main-sidebar .single-post .content .comment li{
@@ -1170,7 +1170,7 @@ Version:	1.0
 }
 .main-sidebar .side-tags .tag a:hover{
 	color:#fff;
-	background:#EF4A81;
+	background:#006DFE;
 	border-color:transparent;
 }
 /* Blog Newslatter CSS */
@@ -1212,7 +1212,7 @@ Version:	1.0
 .main-sidebar .newsletter .letter-inner .form-inner a {
 	height: 42px;
 	width: 100%;
-	background: #EF4A81;
+	background: #006DFE;
 	color: #fff;
 	font-size: 14px;
 	display: block;
@@ -1260,7 +1260,7 @@ Version:	1.0
 	margin-bottom: 25px;
 }
 .blog-single .blog-meta .author i {
-	color: #EF4A81;
+	color: #006DFE;
 	margin-right: 10px;
 	font-size: 13px;
 }
@@ -1285,10 +1285,10 @@ Version:	1.0
 }
 .blog-single .blog-meta span a i {
 	margin-right: 10px;
-	color: #EF4A81;
+	color: #006DFE;
 }
 .blog-single .blog-meta span a:hover{
-	color:#EF4A81;
+	color:#006DFE;
 }
 .blog-single .content p {
 	margin-bottom: 25px;
@@ -1308,11 +1308,11 @@ Version:	1.0
 	color: #555;
 	border: none;
 	margin-bottom: 25px;
-	border-left: 3px solid #EF4A81;
+	border-left: 3px solid #006DFE;
 }
 .blog-single blockquote i {
 	font-size: 30px;
-	color: #EF4A81;
+	color: #006DFE;
 	position: absolute;
 	left: 20px;
 	top: 20px;
@@ -1354,7 +1354,7 @@ Version:	1.0
 }
 .blog-single .share-social .content-tags .tag-inner li a:hover{
 	color:#fff;
-	background:#EF4A81;
+	background:#006DFE;
 }
 /* Comments */
 .blog-single .comments{
@@ -1377,7 +1377,7 @@ Version:	1.0
 	bottom: -1px;
 	height: 100%;
 	width: 3px;
-	background:#EF4A81;
+	background:#006DFE;
 }
 .blog-single .comments{
 	
@@ -1441,7 +1441,7 @@ Version:	1.0
 	padding: 0;
 }
 .blog-single .single-comment .content .btn:hover{
-	color:#EF4A81 !important;
+	color:#006DFE !important;
 }
 .blog-single .single-comment .content .btn:before{
 	display:none;
@@ -1451,7 +1451,7 @@ Version:	1.0
 	margin-right:5px;
 }
 .blog-single .single-comment .content a:hover{
-	color:#EF4A81;
+	color:#006DFE;
 }
 /* Comment Form */
 .blog-single .reply form {
@@ -1476,7 +1476,7 @@ Version:	1.0
 	bottom: -1px;
 	height: 100%;
 	width: 3px;
-	background:#EF4A81;
+	background:#006DFE;
 }
 .blog-single .reply .form-group {
 	margin-bottom: 20px;
@@ -1544,7 +1544,7 @@ Version:	1.0
 	font-size: 17px;
 	font-weight: 500;
 	margin-bottom: 5px;
-	color: #EF4A81;
+	color: #006DFE;
 }
 .contact-us .title h3 {
 	font-size: 25px;
@@ -1562,7 +1562,7 @@ Version:	1.0
 	z-index:5;
 }
 .contact-us .single-head.overlay:before{
-	background: #EF4A81;
+	background: #006DFE;
 	opacity:0.6;
 	z-index:-1;
 }
@@ -1571,7 +1571,7 @@ Version:	1.0
 	margin-bottom:30px;
 }
 .contact-us .single-info i {
-	color: #EF4A81;
+	color: #006DFE;
 	font-size: 18px;
 	display: inline-block;
 	margin-bottom: 15px;
@@ -1662,7 +1662,7 @@ Version:	1.0
 ===============================*/
 .get-started{
 	text-align:center;
-	background: linear-gradient(45deg,#EF4A81,#1407b3);
+	background: linear-gradient(45deg,#006DFE,#1407b3);
 }
 .get-started .small-title {
 	font-size: 14px;
@@ -1687,7 +1687,7 @@ Version:	1.0
 	background: #fff;
 	margin-top: 40px;
 	font-size: 14px;
-	color: #EF4A81;
+	color: #006DFE;
 	border: 1px solid transparent;
 	font-weight: 600;
 }
@@ -1830,7 +1830,7 @@ Version:	1.0
 .error-page .error-inner h1 {
 	font-size: 140px;
 	text-shadow: 3px 5px 2px #3333;
-	color: #EF4A81;
+	color: #006DFE;
 	font-weight: 700;
 }
 .error-page .error-inner h1 span {
@@ -1867,7 +1867,7 @@ Version:	1.0
 	height: 50px;
 	border-radius: 5px;
 	cursor: pointer;
-	background: #EF4A81;
+	background: #006DFE;
 	display: inline-block;
 	position: relative;
 	top: -2px;
@@ -1896,7 +1896,7 @@ Version:	1.0
 .mail-seccess .success-inner h1 {
 	font-size: 100px;
 	text-shadow: 3px 5px 2px #3333;
-	color: #EF4A81;
+	color: #006DFE;
 	font-weight: 700;
 }
 .mail-seccess .success-inner h1 span {
@@ -1950,7 +1950,7 @@ Version:	1.0
 	font-weight: 400;
 }
 .footer .single-footer.f-link li a:hover{
-	color:#EF4A81;
+	color:#006DFE;
 	padding-left:7px;
 }
 .footer h5 {
@@ -1975,7 +1975,7 @@ Version:	1.0
 	color:#8D96BD;
 }
 .footer .footer-social li a:hover{
-	color:#EF4A81;
+	color:#006DFE;
 }
 .footer .copyright {
 	padding-top: 30px;
