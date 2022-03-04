@@ -313,7 +313,7 @@ Version:	1.0
 .site-header .nav li a {
 	color: #666;
 	font-size: 14px;
-	text-transform: capitalize;
+	
 	display: inline-block;
 	font-weight: 500;
 	position: relative;
@@ -958,7 +958,7 @@ Version:	1.0
 }
 .blog .single-news .news-content p {
 	font-weight: 400;
-	text-transform: capitalize;
+	
 	font-size: 13px;
 	letter-spacing: 0px;
 	line-height: 23px;
@@ -985,7 +985,7 @@ Version:	1.0
 	position: relative;
 	font-size: 18px;
 	font-weight: 600;
-	text-transform: capitalize;
+	
 	margin-bottom: 30px;
 	display: block;
 	background: #fff;
@@ -1160,7 +1160,7 @@ Version:	1.0
 	background: #fff;
 	color: #333;
 	padding: 9px 18px;
-	text-transform: capitalize;
+	
 	border-radius: 0;
 	font-size: 13px;
 	background: #F6F7FB;
@@ -1185,7 +1185,7 @@ Version:	1.0
 	overflow:hidden;
 }
 .main-sidebar .newsletter .letter-inner h4 {
-	text-transform: capitalize;
+	
 	margin-bottom: 25px;
 	font-size: 18px;
 	font-weight: 600;
@@ -1219,7 +1219,7 @@ Version:	1.0
 	text-align: center;
 	line-height: 42px;
 	margin-top: 10px;
-	text-transform: capitalize;
+	
 	font-weight: 500;
 	border-radius: 5px;
 }
@@ -1249,7 +1249,7 @@ Version:	1.0
 .blog-single .blog-title {
 	font-size: 24px;
 	font-weight: 600;
-	text-transform: capitalize;
+	
 	margin: 40px 0 15px 0;
 }
 .blog-single .blog-meta {
@@ -1364,7 +1364,7 @@ Version:	1.0
 	position: relative;
 	font-size: 18px;
 	font-weight: 600;
-	text-transform: capitalize;
+	
 	margin-bottom: 30px;
 	display: block;
 	background: #fff;
@@ -1408,7 +1408,7 @@ Version:	1.0
 	margin-bottom: 10px;
 	display: inline-block;
 	margin-bottom: 18px;
-	text-transform: capitalize;
+	
 }
 .blog-single .single-comment .content h4 span {
 	display: inline-block;
@@ -1416,7 +1416,7 @@ Version:	1.0
 	color: #8D8D8D;
 	margin: 0;
 	font-weight: 400;
-	text-transform: capitalize;
+	
 	display: block;
 	margin-top: 5px;
 }
@@ -1435,7 +1435,7 @@ Version:	1.0
 	font-weight: 400;
 	color: #333;
 	border-radius: 4px;
-	text-transform: capitalize;
+	
 	font-size: 14px;
 	background: transparent;
 	padding: 0;
@@ -1463,7 +1463,7 @@ Version:	1.0
 	position: relative;
 	font-size: 18px;
 	font-weight: 600;
-	text-transform: capitalize;
+	
 	margin-bottom: 30px;
 	display: block;
 	background: #fff;
@@ -1548,7 +1548,7 @@ Version:	1.0
 }
 .contact-us .title h3 {
 	font-size: 25px;
-	text-transform: capitalize;
+	
 	font-weight: 600;
 }
 .contact-us .single-head {
@@ -1676,7 +1676,7 @@ Version:	1.0
 	margin: 30px 0 30px 0;
 	display: block;
 	line-height: 50px;
-	text-transform: capitalize;
+	
 }
 .get-started .des{
 	font-size:15px;
