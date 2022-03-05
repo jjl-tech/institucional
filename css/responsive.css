@@ -36,6 +36,7 @@ Version:	1.0
 }
 .site-header .logo {
 	margin-top: 12px;
+	width: 150px;
 }
 .site-header .button {
 	margin-top: 10px;
@@ -167,7 +168,7 @@ Version:	1.0
 	position: absolute;
 	position: relative;
 	padding-bottom: 20px;
-	background: #333;
+	background: #fff;
 }
 .slicknav_menu{
 	display:block;
@@ -209,11 +210,8 @@ Version:	1.0
 	background: transparent;
 	margin-top: 12px;
 }
-.slicknav_nav li{
-	
-}
 .slicknav_nav li a {
-	color: #fff;
+	color: #666;
 	transition: all 0.4s ease;
 	background: none;
 	padding: 7px 10px;
@@ -777,6 +775,12 @@ Version:	1.0
 }
 .footer .single-footer{
 	margin-top:20px;
+}
+.footer-logo {
+	width: 150px;
+}
+.footer .content-align {
+	display: block;
 }
 .footer .footer-top {
 	padding: 45px 0 0 0;
