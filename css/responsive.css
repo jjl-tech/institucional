@@ -167,7 +167,7 @@ Version:	1.0
 	position: absolute;
 	position: relative;
 	padding-bottom: 20px;
-	background: #333;
+	background: #fff;
 }
 .slicknav_menu{
 	display:block;
@@ -213,7 +213,7 @@ Version:	1.0
 	
 }
 .slicknav_nav li a {
-	color: #fff;
+	color: rgb(3, 3, 3);
 	transition: all 0.4s ease;
 	background: none;
 	padding: 7px 10px;
