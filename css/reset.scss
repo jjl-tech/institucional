@@ -340,6 +340,48 @@ big {
     border-radius: 3px;
     border: none;
 }
+.btn1 {
+    padding: 0 54px;
+    line-height: 54px;
+    font-size: 16px;
+    border-radius: 500px;
+    background-color: transparent;
+    color: rgba(255,255,255,.7);
+    border-color: rgba(255,255,255,.7);
+    box-shadow: none;
+
+
+    background: #006dfe;
+    color: #fff;
+    border-radius: 3px;
+    padding: 10px 30px;
+    border-radius: 15px;
+    border: none;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    transition: all 0.4s ease;
+    font-size: 14px;
+    font-weight: 500;
+    position: relative;
+    overflow: hidden;
+    z-index: 2;
+}
+.btn1:before {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background: rgb(255, 253, 253);
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    transition: all 0.4s ease;
+    z-index: -1;
+}
+
 /* Bread Crumbs */
 .breadcrumbs {
     background: #006dfe;
