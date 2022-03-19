@@ -302,10 +302,8 @@ html, body {
 }
 .site-header .nav li a {
 	color: #666;
-	font-size: 16px;
-
+	font-size: 1.7rem;
 	display: inline-block;
-	font-weight: 500;
 	position: relative;
 	padding: 30px 15px;
 	z-index: 3;
