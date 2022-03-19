@@ -1,6 +1,5 @@
-/* Tablet Screen */
 @media only screen and (min-width: 768px) and (max-width: 991px) {
-	/* Header Sticky */
+   
 	.section {
 		padding: 70px 0px;
 	}
@@ -125,10 +124,10 @@
 		padding: 70px 0px 20px 0;
 	}
 }
-/* Mobile Screen */
 @media only screen and (max-width: 767px) {
-	.site-header.sticky {
-	}
+    #btn-orcamento {
+        display: none;
+    }
 	.site-header.sticky .header-bottom {
 		position: absolute;
 		z-index: 999;
@@ -238,8 +237,6 @@
 	.slicknav_menu .slicknav_icon-bar {
 		width: 24px;
 		height: 3px;
-		/* -webkit-box-shadow: 0 1px 0 rgba(0, 0, 0, 0.25); */
-		/* -moz-box-shadow: 0 1px 0 rgba(0, 0, 0, 0.25); */
 		box-shadow: 0 1px 0 rgb(0, 0, 0);
 	}
 	.site-header .main-menu {
@@ -554,7 +551,6 @@
 		padding-top: 20px;
 	}
 }
-/* Mobile Screen */
 @media only screen and (max-width: 450px) {
 	.section {
 		padding: 70px 0px;

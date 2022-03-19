@@ -178,9 +178,6 @@ html, body {
 	background: #fff;
 	color: #333;
 }
-/*=============================
-	Start Buy Pro CSS
-===============================*/
 .buy-pro {
 	text-align: center;
 	background: #ff4d4d;
@@ -213,13 +210,7 @@ html, body {
 	color: #333 !important;
 }
 
-/*=============================
-	End Buy Pro CSS
-===============================*/
 
-/*======================================
-	Start Header CSS
-========================================*/
 .site-header {
 	position: relative;
 }
@@ -299,6 +290,8 @@ html, body {
 .site-header .nav li {
 	position: relative;
 	margin-right: 10px;
+
+    
 }
 .site-header .nav li a {
 	color: #666;
@@ -372,13 +365,7 @@ html, body {
 	display: block;
 	max-height: 34px;
 }
-/*======================================
-   End Header CSS
-========================================*/
 
-/*======================================
-    Start Hero Area CSS
-========================================*/
 .hero-header {
 	min-height: 40vh;
 	display: flex;
@@ -559,13 +546,7 @@ html, body {
 .home-v3 .owl-carousel .owl-controls .owl-nav .owl-next {
 	right: 20px;
 }
-/*======================================
-   End Hero Area CSS
-========================================*/
 
-/*======================================
-   Start Brand Slider CSS
-========================================*/
 .brands {
 	padding: 50px 0;
 	text-align: center;
@@ -589,13 +570,7 @@ html, body {
 .brands .slingle-brand.active img {
 	opacity: 1;
 }
-/*======================================
-   End Brand Slider CSS
-========================================*/
 
-/*=============================
-	Start Work CSS
-===============================*/
 .work {
 	background: #f5f8ff;
 }
@@ -636,13 +611,7 @@ html, body {
 	margin-top: 20px;
 	line-height: 24px;
 }
-/*=============================
-	End Work CSS
-===============================*/
 
-/*======================================
-   Start services Area CSS
-========================================*/
 .services-area {
 	background: #fff;
 }
@@ -684,13 +653,7 @@ html, body {
 .services-area .button .btn:last-child {
 	margin: 0;
 }
-/*======================================
-   End services Area CSS
-========================================*/
 
-/*=============================
-	Start Counter CSS
-===============================*/
 .product-counter-section {
 	padding: 100px 0px;
 	background: linear-gradient(45deg, var(--primary), #1407b3);
@@ -748,13 +711,7 @@ html, body {
 	font-size: 16px;
 	color: #fff;
 }
-/*=============================
-	/End Counter CSS
-===============================*/
 
-/*=============================
-	Pricing Table CSS
-===============================*/
 .pricing-table {
 	background: #fff;
 	position: relative;
@@ -836,13 +793,7 @@ html, body {
 	padding: 16px 32px;
 	color: #fff;
 }
-/*=============================
-	End Pricing Table CSS
-===============================*/
 
-/*=============================
-	Start FAQ CSS
-===============================*/
 
 .faq-section {
 	background: #fff;
@@ -866,10 +817,10 @@ html, body {
 	background-repeat: no-repeat;
 	background-size: contain;
 	margin-right: 1rem;
-	background-image: url(img/arrow-up.svg);
+	background-image: url("../img/arrow-up.svg");
 }
 .faq-section .card-header .collapsed .arrow-container {
-	background-image: url(img/arrow-down.svg);
+	background-image: url("../img/arrow-down.svg");
 }
 .faq-section .card-body {
 	color: #666;
@@ -896,13 +847,7 @@ html, body {
 	text-decoration: none;
 	color: var(--primary);
 }
-/*=============================
-	End FAQ Area CSS
-===============================*/
 
-/*=============================
-	Blog CSS CSS
-===============================*/
 .blog {
 	background: #fff;
 }
@@ -1509,13 +1454,7 @@ html, body {
 	height: 50px;
 	border: none;
 }
-/*======================================
-   End Blog CSS
-========================================*/
 
-/*======================================
-	Contact CSS
-========================================*/
 .contact-us {
 	position: relative;
 	background: #f5f8ff;
@@ -1641,13 +1580,7 @@ html, body {
 	height: 50px;
 	border: none;
 }
-/*======================================
-	End Contact CSS
-========================================*/
 
-/*=============================
-	Start Get Started CSS
-===============================*/
 .get-started {
 	text-align: center;
 	background: linear-gradient(45deg, var(--primary), #1407b3);
@@ -1684,9 +1617,6 @@ html, body {
 	background: transparent;
 }
 
-/*======================================
-	Start Error 404 CSS
-========================================*/
 .error-page {
 	text-align: center;
 	background: #fff;
@@ -1746,13 +1676,7 @@ html, body {
 .error-page .search-form .btn:hover {
 	background: #333;
 }
-/*======================================
-	End Error 404 CSS
-========================================*/
 
-/*======================================
-	Start Mail Success CSS
-========================================*/
 .mail-seccess {
 	text-align: center;
 	background: #fff;
@@ -1781,13 +1705,7 @@ html, body {
 .mail-seccess .success-inner .btn {
 	color: #fff;
 }
-/*======================================
-	End Mail Success CSS
-========================================*/
 
-/*=============================
-	Start Footer CSS
-===============================*/
 .footer {
 	background: #edf2ff;
 	border-top: 1px solid #d8e3fe;
@@ -1843,11 +1761,16 @@ html, body {
 	display: inline-block;
 	margin-right: 15px;
 }
+.footer .footer-social li a i{
+    margin-top: 1rem;
+    font-size: 2.2rem;
+}
 .footer .footer-social li a {
 	color: #8d96bd;
-}
-.footer .footer-social li a:hover {
-	color: var(--primary);
+
+    &:hover {
+        color: var(--primary);
+    }
 }
 .footer .copyright {
 	border-top: 1px solid #dbdbdb;
@@ -1857,6 +1780,11 @@ html, body {
     padding-top: 2rem;
     font-size: 1.6rem;
 }
-/*=============================
-	End Footer CSS
-===============================*/
+
+.accordion-item {
+    margin-top: 2rem;
+
+    button {
+        font-size: 1.8rem;
+    }
+}
