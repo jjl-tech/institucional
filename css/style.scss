@@ -1788,3 +1788,22 @@ html, body {
         font-size: 1.8rem;
     }
 }
+
+.btn-orcamento {
+    padding: 1.6rem;
+    background: #FFF;
+    color: var(--primary);
+    font-size: 2rem;
+    transition: all 0.3s ease-in-out;
+    border-radius: 3px;
+    will-change: transform !important;
+
+    &:hover {
+        transform: scale(1.1);
+    }
+
+    &.services {
+        background: var(--primary);
+        color: #FFF;
+    }
+}
