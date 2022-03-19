@@ -83,13 +83,6 @@
         });
 
     });
-   
-
-    $(window).on('load', function () {
-        "use strict";
-        $(".preeloader").fadeOut(1000);
-
-    });
 
     $('.currentYear').text(new Date().getFullYear())
 })(jQuery);
