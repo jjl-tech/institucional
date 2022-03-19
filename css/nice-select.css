@@ -1,4 +1,3 @@
-
 .nice-select {
     -webkit-tap-highlight-color: transparent;
     background-color: #fff;
@@ -31,7 +30,7 @@
 }
 
 .nice-select:hover {
-    border-color: #3164F4;
+    border-color: #3164f4;
 }
 
 .nice-select:active,
@@ -43,7 +42,7 @@
 .nice-select:after {
     border-bottom: 2px solid #999;
     border-right: 2px solid #999;
-    content: '';
+    content: "";
     display: block;
     height: 8px;
     margin-top: -4px;
@@ -150,7 +149,7 @@
 
 .nice-select .option {
     cursor: pointer;
-    font-weight: 400;
+    font-weight: 500;
     line-height: 40px;
     list-style: none;
     min-height: 40px;
@@ -163,7 +162,7 @@
 }
 
 .nice-select .option:hover {
-    background-color: #238AC1;
+    background-color: #238ac1;
     color: #fff;
 }
 
