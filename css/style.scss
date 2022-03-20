@@ -23,6 +23,11 @@ html, body {
 	font-weight: 500;
 }
 
+.container {
+    padding: 0 1.6rem !important;
+    max-width: 1240px !important;
+}
+
 
 /* Preloader */
 .preeloader {
@@ -616,8 +621,8 @@ html, body {
 	background: #fff;
 }
 .content-info {
-	display: flex;
-	align-items: center;
+	// display: flex;
+	// align-items: center;
 }
 .services-area .info-text {
 	position: relative;
@@ -1782,11 +1787,35 @@ html, body {
     font-size: 1.6rem;
 }
 
+.accordion-button {
+    // padding: 3rem;
+    line-height: 2.7rem;
+    
+    &:hover {
+        color: var(--primary);
+    }
+
+    &:focus {
+        box-shadow: none;
+    }
+
+    &:not(.collapsed) {
+        background-color: transparent;
+        color: var(--primary);
+    }
+}
+
 .accordion-item {
-    margin-top: 2rem;
+    margin-top: 2.2rem;
 
     button {
         font-size: 1.8rem;
+    }
+}
+
+.section-title {
+    h2 {
+        font-weight: 600;
     }
 }
 
@@ -1813,4 +1842,8 @@ html, body {
 
         }
     }
+}
+
+#logo {
+    max-width: 25rem;
 }
