@@ -1,507 +1,1109 @@
 <!DOCTYPE html>
-<html lang="pt">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="utf-8">
-    <meta name="copyright" content="Takeizi">
-    <meta name="theme-color" content="#006dfe">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="keywords"
-        content="takeizi, criação de sites, website, londrina, orçamento, wordpress, cms, hotsite, site" />
-    <meta name="author" content="Takeizi" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Takeizi | Processos mais simples com IA, automação e software sob medida</title>
+  <meta name="description" content="A Takeizi ajuda pequenas e médias empresas a identificar processos que tomam tempo demais e a melhorá-los com inteligência artificial, automações, integrações e sistemas sob medida. Diagnóstico gratuito.">
+  <meta name="theme-color" content="#006dfe">
+  <link rel="canonical" href="https://www.takeizi.com.br/">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Open Graph: substitua a imagem por uma versão atualizada (1200x630) quando houver -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.takeizi.com.br/">
+  <meta property="og:title" content="Takeizi | Processos mais simples com IA, automação e software sob medida">
+  <meta property="og:description" content="Conte qual processo da sua empresa dá trabalho demais. A Takeizi ajuda a entender o problema e a encontrar a solução adequada. Diagnóstico gratuito.">
+  <meta property="og:image" content="https://takeizi.s3.amazonaws.com/facebook.png">
+  <meta name="twitter:card" content="summary_large_image">
 
-    <link rel="canonical" href="https://takeizi.com.br" data-baseprotocol="https:" data-basehost="takeizi.com.br">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/favicon.png">
 
-    <title>Takeizi - Criação de Sites </title>
-    <meta name="title" content="Takeizi">
-    <meta name="description"
-        content="A Takeizi desenvolve projetos personalizados com base nas suas necessidades para você alcançar cada vez mais seu público.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
 
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.facebook.com/takeizi">
-    <meta property="og:title" content="Takeizi">
-    <meta property="og:description"
-        content="Não importa o tamanho da sua empresa, desenvolvemos projetos personalizados com base nas suas necessidades para você alcançar cada vez mais seu público.">
-    <meta property="og:image" content="https://takeizi.s3.amazonaws.com/facebook.png">
+  <!-- Métricas: Google Analytics (G-Z56WJ7XMXF) e Microsoft Clarity (fvwyfd58kq), os mesmos do site atual.
+       Só carregam depois que a pessoa aceita os cookies no aviso (escolha salva no navegador).
+       Não carregam quando o site é aberto no próprio computador (localhost), para não misturar testes com visitas reais. -->
+  <script>
+    window.takeiziMetricas = function () {
+      if (window.takeiziMetricasOn) return;
+      if (/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) return;
+      window.takeiziMetricasOn = true;
 
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://metatags.io/">
-    <meta property="twitter:title" content="Takeizi">
-    <meta property="twitter:description"
-        content="Não importa o tamanho da sua empresa, desenvolvemos projetos personalizados com base nas suas necessidades para você alcançar cada vez mais seu público.">
-    <meta property="twitter:image" content="https://takeizi.s3.amazonaws.com/facebook.png">
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-Z56WJ7XMXF';
+      document.head.appendChild(ga);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-Z56WJ7XMXF');
 
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-
-    <link rel="icon" type="image/png" href="https://takeizi.s3.amazonaws.com/facebook.png">
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <link href="https://cdn.lineicons.com/1.0.1/LineIcons.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css"
-        integrity="sha512-aOG0c6nPNzGk+5zjwyJaoRUgCdOrfSDhmMID2u4+OIslr0GjpLKo7Xm0Ao3xmpM4T8AmIouRkqwj1nrdVsLKEQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <link rel="apple-touch-icon" sizes="57x57" href="./img/favicons/apple-icon-57x57.png">
-    <link rel="apple-touch-icon" sizes="60x60" href="./img/favicons/apple-icon-60x60.png">
-    <link rel="apple-touch-icon" sizes="72x72" href="./img/favicons/apple-icon-72x72.png">
-    <link rel="apple-touch-icon" sizes="76x76" href="./img/favicons/apple-icon-76x76.png">
-    <link rel="apple-touch-icon" sizes="114x114" href="./img/favicons/apple-icon-114x114.png">
-    <link rel="apple-touch-icon" sizes="120x120" href="./img/favicons/apple-icon-120x120.png">
-    <link rel="apple-touch-icon" sizes="144x144" href="./img/favicons/apple-icon-144x144.png">
-    <link rel="apple-touch-icon" sizes="152x152" href="./img/favicons/apple-icon-152x152.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="./img/favicons/apple-icon-180x180.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="./img/favicons/android-icon-192x192.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="./img/favicons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="./img/favicons/favicon-96x96.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="./img/favicons/favicon-16x16.png">
-    <link rel="manifest" href="./img/favicons/manifest.json">
-    <meta name="msapplication-TileColor" content="#ffffff">
-    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
-
-    <link rel="stylesheet" href="./css/magnific-popup.min.css">
-    <link rel="stylesheet" href="./css/font-awesome.css">
-    <link rel="stylesheet" href="./css/LineIcons.css">
-    <link rel="stylesheet" href="./css/owl-carousel.css">
-    <link rel="stylesheet" href="./css/slicknav.min.css">
-    <link rel="stylesheet" href="./css/animate.css">
-    <link rel="stylesheet" href="./css/reset.scss">
-    <link rel="stylesheet" href="./css/style.scss">
-    <link rel="stylesheet" href="./css/responsive.scss">
-
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z56WJ7XMXF"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag("js", new Date());
-
-        gtag("config", "G-Z56WJ7XMXF");
-    </script>
-
-    <script type="text/javascript">
-        (function(c,l,a,r,i,t,y){
-            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-        })(window, document, "clarity", "script", "fvwyfd58kq");
-    </script>
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, 'clarity', 'script', 'fvwyfd58kq');
+    };
+    try { if (localStorage.getItem('takeizi-cookies') === 'aceito') window.takeiziMetricas(); } catch (e) {}
+  </script>
 </head>
+<body>
+  <!-- Ícones (sprite SVG) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol>
+      <symbol id="i-files" viewBox="0 0 24 24"><path d="M15 2H9a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V7z"/><path d="M15 2v5h5"/><path d="M3 7.6v12.8A1.6 1.6 0 0 0 4.6 22h9.8"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3l1.8 4.7L17.5 9.5l-4.7 1.8L11 16l-1.8-4.7L4.5 9.5l4.7-1.8z"/><path d="M18.5 14l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+      <symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M6.5 10v3a2 2 0 0 0 2 2H14"/></symbol>
+      <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 2v6"/><path d="M15 2v6"/><path d="M6 8h12v3a6 6 0 0 1-12 0z"/><path d="M12 17v5"/></symbol>
+      <symbol id="i-app" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M9 20V9"/></symbol>
+      <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10.5V17M8 7.2v.01M12 17v-3.5a2.5 2.5 0 0 1 5 0V17M12 10.5V17"/></symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h2.5l.5-4h-3V7.5a.5.5 0 0 1 .5-.5H15z"/></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></symbol>
+      <symbol id="i-google" viewBox="0 0 24 24"><path fill="#4285F4" stroke="none" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" stroke="none" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" stroke="none" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" stroke="none" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></symbol>
+      <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.2-4.4A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></symbol>
+      <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18.5 14.5A6.5 6.5 0 0 1 21.5 20"/></symbol>
+      <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="i-steps" viewBox="0 0 24 24"><path d="M4 20h4v-4h4v-4h4V8h4"/><path d="M4 20V4"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.5 12h11.5l2-8H6.2"/></symbol>
+      <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+      <symbol id="i-sync" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8"/><path d="M4 3v5h5"/><path d="M4 13a8 8 0 0 0 14.3 4.9L20 16"/><path d="M20 21v-5h-5"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18"/><path d="M16 15h2"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></symbol>
+      <symbol id="i-health" viewBox="0 0 24 24"><path d="M20.8 8.6a5 5 0 0 0-8.8-3.2 5 5 0 0 0-8.8 3.2c0 5.4 8.8 11.4 8.8 11.4s8.8-6 8.8-11.4z"/><path d="M3.5 12h4l2-3 3 6 2-3h6"/></symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 9h4l4 4v3h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+      <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l6 4V10l6 4V4h6v17z"/><path d="M7 17h2M12 17h2M17 17h2"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol>
+      <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></symbol>
+      <symbol id="i-food" viewBox="0 0 24 24"><path d="M6 3v8a2 2 0 0 0 4 0V3M8 11v10"/><path d="M17 21V3c-2 1-3 4-3 7h3"/></symbol>
+      <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0"/><path d="M5 11v9h14v-9M10 20v-5h4v5"/></symbol>
+      <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 6.3-6.3a4 4 0 0 1-5-5L9 4l2-1z"/><path d="M3 21l5-5"/></symbol>
+      <symbol id="i-hospital" viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16"/><path d="M2 21h20M12 7v6M9 10h6M10 21v-4h4v4"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    </defs>
+  </svg>
 
-<body class="js">
-    <header id="site-header" class="site-header">
-        <div class="header-bottom">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-2 col-md-2 col-12">
-                        <div class="logo">
-                            <img src="./img/logo1.svg" alt="Takeizi">
-                        </div>
-                        <div class="mobile-nav"></div>
-                    </div>
-                    <div class="col-lg-10 col-md-10 col-12">
-                        <div class="main-menu mx-4">
-                            <nav class="navigation">
-                                <ul class="nav menu d-flex">
-                                    <li class="active"><a href="#home">Início</a></li>
-                                    <li><a href="#servicos">Serviços</a></li>
-                                    <li><a href="#sobre">Sobre</a></li>
-                                    <li><a href="#faq">FAQ</a></li>
-                                    <li><a href="#footer">Contato</a></li>
-                                </ul>
-                            </nav>
-                        </div>
-                        <a href="https://api.whatsapp.com/send?phone=5543999264495&text=Ol%C3%A1,%20gostaria%20de%20fazer%20um%20or%C3%A7amento."
-                            target="_blank" id="btn-orcamento" class="button">Realizar Orçamento</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-    <section class="hero-header primary-header slider-header" id="home">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-5 col-12">
-                    <div class="hero-header-content">
-                        <p>Planeje seu negócio</p>
-                        <h1>Aumente sua<b> produtividade</b></h1>
-                        <p>
-                            Não importa o tamanho da sua empresa, desenvolvemos projetos personalizados com base nas
-                            suas necessidades para você alcançar cada vez mais seu público.
-                        </p>
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Takeizi — voltar ao início">
+        <img src="assets/img/logo-takeizi.svg" alt="Takeizi" width="140" height="31">
+      </a>
 
-                        <div class="button">
-                            <a href="https://api.whatsapp.com/send?phone=5543999264495&text=Ol%C3%A1,%20gostaria%20de%20fazer%20um%20or%C3%A7amento."
-                                class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-                                Faça já um orçamento
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-7 col-12">
-                    <div class="hero-header-image">
-                        <img src="img/hero-image.svg" alt="Ilustração homem sentando navegando na internet">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+      <nav class="main-nav" id="menu-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="#solucoes">Soluções</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#exemplos">Exemplos</a></li>
+          <li><a href="#formatos">Formatos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+        </ul>
+        <a href="#contato" class="btn btn-primary btn-sm nav-cta" data-formato="Diagnóstico gratuito">Diagnóstico gratuito</a>
+      </nav>
 
-    <section class="blog section" id="servicos">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="section-title">
-                        <h2>NOSSOS SERVIÇOS</h2>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="single-news">
-                        <div class="news-head">
-                            <img loading="lazy" src="img/Untitled-5.png" alt="Ilustração">
-                        </div>
-                        <div class="news-body">
-                            <div class="news-content">
-                                <h2>CMS</h2>
-                                <p>Sistema de Gestão de Conteúdo ou CMS, como o próprio nome diz, é a
-                                    possibilidade de gerenciar conteúdo dinâmico de forma simples, ou seja, manter um
-                                    blog, loja virtual ou outro tipo de site que precisa ser atualizado de forma
-                                    constante.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="single-news">
-                        <div class="news-head">
-                            <img loading="lazy" src="img/Untitled-9.png" alt="Ilustração">
-                        </div>
-                        <div class="news-body">
-                            <div class="news-content">
-
-                                <h2>E-commerce</h2>
-                                <p class="text">Loja virtual, loja online, comércio eletrônico ou e-commerce nada mais é
-                                    que um site onde permite vender pela internet produtos ou
-                                    serviços.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="single-news">
-                        <div class="news-head">
-                            <img src="img/Untitled-4.fw.png" alt="Ilustração" loading="lazy">
-                        </div>
-                        <div class="news-body">
-                            <div class="news-content">
-
-                                <h2>Hotsite</h2>
-                                <p class="text">Hotsites são sites temporário. o intuito é usar este espaço digital como
-                                    uma forma de agregar um projeto maior, que está presente em outros meios de
-                                    veiculação. um grande exemplo de hotsite são as páginas criadas para eventos, que
-                                    ocorrem em um período de tempo determinado e que após o fim deste, o site deixa de
-                                    existir.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="single-news">
-                        <div class="news-head">
-                            <img src="img/Untitled-6.png" alt="Ilustração" loading="lazy">
-                        </div>
-                        <div class="news-body">
-                            <div class="news-content">
-                                <h2>Institucional</h2>
-                                <p class="text">Neste caso o objetivo é ser uma página informativa, onde o cliente pode
-                                    saber mais sobre os produtos e serviços que a empresa oferece e ter as informações
-                                    de contato de forma clara e objetiva a fim de visitar a loja física, fazer uma
-                                    ligação ou enviar uma mensagem.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="single-news">
-                        <div class="news-head">
-                            <img src="img/Untitled-11.png" alt="Ilustração" loading="lazy">
-                        </div>
-                        <div class="news-body">
-                            <div class="news-content">
-
-                                <h2>Landing page</h2>
-                                <p class="text">Estas páginas costumam dispor de um conteúdo gratuito, mas no fim deste,
-                                    oferecem uma ferramenta, informações mais específicas ou materiais extras mediante o
-                                    cadastro do usuário em um
-                                    formulário.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="single-news">
-                        <div class="news-head">
-                            <img src="img/Untitled-10.png" alt="Ilustração" loading="lazy">
-                        </div>
-                        <div class="news-body">
-                            <div class="news-content">
-
-                                <h2>Single page</h2>
-                                <p class="text">Neste tipo de construção, as informações do site são condensadas em uma
-                                    única página, e por isso tende a ser mais rápido que um site
-                                    tradicional.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="d-flex justify-content-center mt-5">
-                    <button class="btn-orcamento services">
-                        <a href="https://api.whatsapp.com/send?phone=5543999264495&text=Ol%C3%A1,%20gostaria%20de%20fazer%20um%20or%C3%A7amento."
-                            target="_blank" rel="noopener noreferrer">
-                            Faça já um orçamento
-                        </a>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="work section" id="sobre">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-7 col-12">
-                    <div class="info-media right">
-                        <img src="img/service-img1.svg" alt="Ilustração" loading="lazy">
-                    </div>
-                </div>
-                <div class="col-lg-5 col-12 content-info">
-                    <div class="info-text">
-                        <h2 class="main-title">Sobre nosso trabalho</h2>
-                        <p class="des">Desenvolvemos sites otimizados, de alta performance e com entrega dentro do prazo
-                            estipulado. Todos nossos projetos de criação são customizados e personalizamos para atender
-                            as necessidades individuais de cada um de nossos clientes e parceiros.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-5 col-12 content-info">
-                    <div class="info-text">
-                        <h2 class="main-title">Sobre a empresa</h2>
-                        <p class="des">Estamos em uma era de hiperconectividade e disponibilidade de dados em nuvem.
-                            Diante disso, buscamos ajudar as empresas a se posicionarem no mundo digital que esta em
-                            constante mudança, para permitir que elas se adaptem a nova realidade e alcance uma
-                            visibilidade cada vez maior.</p>
-                    </div>
-                </div>
-                <div class="col-lg-7 col-12">
-                    <div class="info-media right">
-                        <img src="img/service-img2.svg" alt="Ilustração" loading="lazy">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <div class="brands">
-        <div class="section-title">
-            <h2>Alguns de nossos clientes</h2>
-        </div>
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="brand-slider">
-                        <a href="https://rabelobrindes.com.br" target="_blank" rel="noopener noreferrer" class="slingle-brand">
-                            <img src="img/rabelo.png" alt="Rabelo Brindes">
-                        </a>
-                        <a href="https://cursaueducacao.com.br/" class="slingle-brand" target="_blank" rel="noopener noreferrer">
-                            <img loading="lazy" src="img/cursau.png" alt="Cursau Educação">
-                        </a>
-                        <a href="https://inlinefix.com.br" class="slingle-brand" target="_blank" rel="noopener noreferrer">
-                            <img loading="lazy" src="img/inline.jpg" alt="InlineFix">
-                        </a>
-                        <a href="https://vitoriasalvatore.com.br" class="slingle-brand" target="_blank" rel="noopener noreferrer">
-                            <img loading="lazy" src="img/vitoriasalvatore.png" alt="Vitória Salvatore">
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="sr-only">Abrir menu</span>
+        <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
     </div>
+  </header>
 
-    <section class="product-counter-section">
-        <div class="product-counter-wrap">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-12 col-12">
-                        <div class="counter-content-wrap">
-                            <i class="lni lni-rocket"></i>
-                            <h3 class="counter-title"><strong>QUERO CRIAR UM SITE PROFISSIONAL</strong>
-                            </h3>
+  <main id="conteudo">
 
-                            <div class="m-5">
-                                <button class="btn-orcamento">
-                                    <a href="https://api.whatsapp.com/send?phone=5543999264495&text=Ol%C3%A1,%20gostaria%20de%20fazer%20um%20or%C3%A7amento."
-                                        target="_blank" rel="noopener noreferrer">
-                                        Solicitar Orçamento
-                                    </a>
-                                </button>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
+    <!-- ============ 1. INÍCIO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero-bg" aria-hidden="true"><span class="blob blob-1"></span><span class="blob blob-2"></span><span class="blob blob-3"></span></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light">IA, automação e software sob medida</p>
+          <h1 id="hero-titulo">Tem um processo de <span class="rot-wrap"><span class="sr-only">pedidos, orçamentos, atendimento, cobrança ou estoque</span><span class="rot" aria-hidden="true" data-words="pedidos|orçamentos|atendimento|cobrança|estoque|relatórios">pedidos</span></span> que toma tempo demais? <span class="h1-sub">A gente ajuda a <span class="mark">simplificar<svg class="mark-line" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10 C 45 3, 110 2, 197 7"/></svg></span>.</span></h1>
+          <p class="lead">
+            A Takeizi ajuda pequenas e médias empresas a entender onde o trabalho emperra e a melhorar esses processos com
+            inteligência artificial, automações e sistemas feitos sob medida.
+          </p>
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-light btn-lg" data-formato="Diagnóstico gratuito">
+              Vamos conversar sobre seu processo
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="https://wa.me/5543984479356?text=Ol%C3%A1%2C%20Takeizi!%20Gostaria%20de%20conversar%20sobre%20um%20processo%20da%20minha%20empresa." class="btn btn-ghost-light btn-lg" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              Falar no WhatsApp
+            </a>
+          </div>
+          <ul class="hero-stats">
+            <li><b>+7 anos</b><span>no mercado</span></li>
+            <li><b>Diagnóstico</b><span>gratuito e sem compromisso</span></li>
+          </ul>
         </div>
+
+        <!-- Diagrama ilustrativo: canais de entrada → automação com IA → sistema e equipe -->
+        <div class="hero-visual">
+          <figure class="diagram-card">
+            <figcaption class="diagram-head">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              Exemplo: para onde vai um pedido
+            </figcaption>
+            <svg class="diagram" viewBox="0 0 560 330" role="img" aria-labelledby="diagrama-desc">
+              <desc id="diagrama-desc">Ilustração: mensagens que chegam por WhatsApp, e-mail e planilhas passam por uma etapa de automação com inteligência artificial, que hoje costuma ser feita à mão, e seguem organizadas para o sistema de gestão e para a equipe.</desc>
+              <defs>
+                <linearGradient id="g-core" x1="0" y1="1" x2="1" y2="0">
+                  <stop offset="0" stop-color="#006dfe"/>
+                  <stop offset="1" stop-color="#1407b3"/>
+                </linearGradient>
+              </defs>
+
+              <!-- conexões -->
+              <g class="d-lines" fill="none">
+                <path d="M170 62 C196 62 186 165 214 165"/>
+                <path d="M170 165 H214"/>
+                <path d="M170 268 C196 268 186 165 214 165"/>
+                <path d="M362 165 C388 165 384 97 410 97"/>
+                <path d="M362 165 C388 165 384 233 410 233"/>
+              </g>
+              <g class="d-flow" fill="none">
+                <path d="M170 62 C196 62 186 165 214 165"/>
+                <path d="M170 165 H214"/>
+                <path d="M170 268 C196 268 186 165 214 165"/>
+                <path d="M362 165 C388 165 384 97 410 97"/>
+                <path d="M362 165 C388 165 384 233 410 233"/>
+              </g>
+
+              <!-- dados em movimento (sincronizados num ciclo de 3,6 s) -->
+              <g class="d-pulses">
+                <circle r="5" class="d-pulse"><animateMotion dur="3.6s" repeatCount="indefinite" path="M170 62 C196 62 186 165 214 165" keyPoints="0;0;1;1" keyTimes="0;0.00;0.30;1" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.00;0.03;0.28;0.31;1"/></circle>
+                <circle r="5" class="d-pulse"><animateMotion dur="3.6s" repeatCount="indefinite" path="M170 165 H214" keyPoints="0;0;1;1" keyTimes="0;0.05;0.35;1" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.05;0.08;0.33;0.36;1"/></circle>
+                <circle r="5" class="d-pulse"><animateMotion dur="3.6s" repeatCount="indefinite" path="M170 268 C196 268 186 165 214 165" keyPoints="0;0;1;1" keyTimes="0;0.10;0.40;1" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.10;0.13;0.38;0.41;1"/></circle>
+                <circle r="5" class="d-pulse d-pulse-out"><animateMotion dur="3.6s" repeatCount="indefinite" path="M362 165 C388 165 384 97 410 97" keyPoints="0;0;1;1" keyTimes="0;0.55;0.82;1" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.55;0.58;0.80;0.83;1"/></circle>
+                <circle r="5" class="d-pulse d-pulse-out"><animateMotion dur="3.6s" repeatCount="indefinite" path="M362 165 C388 165 384 233 410 233" keyPoints="0;0;1;1" keyTimes="0;0.55;0.82;1" calcMode="linear"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.55;0.58;0.80;0.83;1"/></circle>
+              </g>
+
+              <!-- entradas -->
+              <g class="d-node">
+                <rect x="16" y="35" width="154" height="54" rx="14"/>
+                <use href="#i-whatsapp" x="32" y="50" width="24" height="24" class="d-ico"/>
+                <text x="66" y="67">WhatsApp</text>
+              </g>
+              <g class="d-node">
+                <rect x="16" y="138" width="154" height="54" rx="14"/>
+                <use href="#i-mail" x="32" y="153" width="24" height="24" class="d-ico"/>
+                <text x="66" y="170">E-mail</text>
+              </g>
+              <g class="d-node">
+                <rect x="16" y="241" width="154" height="54" rx="14"/>
+                <use href="#i-table" x="32" y="256" width="24" height="24" class="d-ico"/>
+                <text x="66" y="273">Planilhas</text>
+              </g>
+
+              <!-- núcleo -->
+              <rect class="d-core-glow" x="214" y="110" width="148" height="110" rx="20">
+                <animate attributeName="stroke-width" dur="3.6s" repeatCount="indefinite" values="0;0;22;0;0" keyTimes="0;0.38;0.48;0.62;1"/>
+                <animate attributeName="stroke-opacity" dur="3.6s" repeatCount="indefinite" values="0;0;.35;0;0" keyTimes="0;0.38;0.48;0.62;1"/>
+              </rect>
+              <g class="d-core">
+                <rect x="214" y="110" width="148" height="110" rx="20" fill="url(#g-core)"/>
+                <use href="#i-spark" x="276" y="124" width="26" height="26" class="d-ico-core"/>
+                <text x="288" y="174" text-anchor="middle">Automação</text>
+                <text x="288" y="196" text-anchor="middle" class="d-core-sub">com IA</text>
+              </g>
+              <path class="d-bracket" d="M220 236 v8 h136 v-8" fill="none"/>
+              <text class="d-note" x="288" y="266" text-anchor="middle">o trecho que hoje</text>
+              <text class="d-note" x="288" y="284" text-anchor="middle">é feito à mão</text>
+
+              <!-- saídas -->
+              <g class="d-node">
+                <rect x="410" y="70" width="134" height="54" rx="14"/>
+                <use href="#i-database" x="424" y="85" width="24" height="24" class="d-ico"/>
+                <text x="456" y="102">Sistema</text>
+              </g>
+              <g class="d-node">
+                <rect x="410" y="206" width="134" height="54" rx="14"/>
+                <use href="#i-users" x="424" y="221" width="24" height="24" class="d-ico"/>
+                <text x="456" y="238">Equipe</text>
+              </g>
+            </svg>
+          </figure>
+          <div class="float-chip chip-a" aria-hidden="true"><svg class="icon"><use href="#i-users"/></svg> Revisão humana onde importa</div>
+          <div class="notif-stack" aria-hidden="true">
+            <div class="notif is-on"><span class="notif-ico notif-wa"><svg class="icon"><use href="#i-whatsapp"/></svg></span><span><b>Novo pedido pelo WhatsApp</b><small>Marcos A. · 3 itens</small></span><em>agora</em></div>
+            <div class="notif"><span class="notif-ico notif-ai"><svg class="icon"><use href="#i-spark"/></svg></span><span><b>IA organizou o pedido</b><small>Entrega sexta · endereço do cadastro</small></span><em>agora</em></div>
+            <div class="notif"><span class="notif-ico notif-ok"><svg class="icon"><use href="#i-check"/></svg></span><span><b>Pedido lançado no sistema</b><small>Equipe avisada automaticamente</small></span><em>agora</em></div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="faq" class="faq-section section">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="section-title">
-                        <h2>Dúvidas Frequentes</h2>
-                        <p>Preparamos diversas respostas para você tirar suas dúvidas de um jeito fácil. Faça uma
-                            pesquisa e fique por dentro de tudo com a Takeizi. </p>
-                    </div>
-                </div>
+    <!-- ============ 2. PROBLEMAS ============ -->
+    <section class="section problems" id="problemas" aria-labelledby="problemas-titulo">
+
+      <div class="container">
+        <div class="problems-head reveal">
+          <p class="eyebrow eyebrow-line">O problema</p>
+          <h2 id="problemas-titulo" class="display-title">A empresa cresceu.<br>O processo ficou para trás.</h2>
+          <p class="section-sub">Tarefas que dependem de uma pessoa, informações em vários lugares, horas gastas copiando dados de um lado para o outro.
+            <strong>Normalmente o problema não é a equipe: é o processo.</strong> E dá para melhorar sem virar a empresa de cabeça para baixo.</p>
+        </div>
+
+        <ol class="problem-cols">
+          <li class="reveal">
+            <span class="big-num" aria-hidden="true">01</span>
+            <h3>Tarefas que dependem de alguém</h3>
+            <p>Pedidos, financeiro, atendimento: quando a pessoa que sabe fazer está ocupada, de férias ou sai da empresa, o trabalho para.</p>
+          </li>
+          <li class="reveal">
+            <span class="big-num" aria-hidden="true">02</span>
+            <h3>Trabalho repetido e redigitado</h3>
+            <p>Copiar dados entre planilhas, e-mails e sistemas toma horas toda semana e abre espaço para erros e retrabalho.</p>
+          </li>
+          <li class="reveal">
+            <span class="big-num" aria-hidden="true">03</span>
+            <h3>Informação espalhada</h3>
+            <p>Parte está no WhatsApp, parte no e-mail, parte em planilhas diferentes. Fica difícil acompanhar clientes, pedidos e números.</p>
+          </li>
+        </ol>
+
+        <div class="symptoms reveal">
+          <p>Talvez você reconheça:</p>
+          <ul>
+            <li>Relatórios montados à mão todo mês</li>
+            <li>Pedidos chegando por vários canais</li>
+            <li>Lembretes que dependem de memória</li>
+            <li>Cadastros digitados duas vezes</li>
+            <li>Vontade de usar IA sem saber por onde começar</li>
+          </ul>
+          <a href="#contato" class="link-arrow" data-formato="Diagnóstico gratuito">Contar meu desafio <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. SOLUÇÕES (blocos com mockups) ============ -->
+    <section class="section section-tint" id="solucoes" aria-labelledby="solucoes-titulo">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <p class="eyebrow">Soluções</p>
+            <h2 id="solucoes-titulo" class="section-title">Por onde sua empresa quer começar?</h2>
+          </div>
+          <p class="section-sub">Escolha o desafio mais parecido com o seu. Você não precisa saber qual tecnologia usar: se não tiver certeza, a gente descobre junto no diagnóstico gratuito.</p>
+        </div>
+
+        <div class="bento">
+
+          <!-- A: Automação -->
+          <article class="tile tile-a reveal">
+            <div class="tile-copy">
+              <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#i-flow"/></svg></span>
+              <p class="tile-kicker">Automação de processos</p>
+              <h3>Parar de repetir tarefas manuais</h3>
+              <p>Automatizar é fazer o computador executar, sozinho, etapas que hoje alguém faz à mão, seguindo as regras do seu negócio.</p>
+              <a href="#contato" class="link-arrow" data-formato="Ainda não sei">Conversar sobre isso <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
+            <div class="mock mock-panel" aria-hidden="true">
+              <div class="mock-bar"><span class="dots"><i></i><i></i><i></i></span><span class="mock-url">painel de pedidos</span></div>
+              <div class="mock-title"><strong>Pedidos de hoje</strong><svg class="icon"><use href="#i-bell"/></svg></div>
+              <ul class="mock-rows">
+                <li><span class="av">M</span><span class="who"><b>Marcos A.</b><small>3 itens · entrega sexta</small></span><span class="src">WhatsApp</span><span class="tag tag-new">Novo</span></li>
+                <li><span class="av av-2">J</span><span class="who"><b>Juliana P.</b><small>1 item · retirada</small></span><span class="src">Site</span><span class="tag tag-ok">Confirmado</span></li>
+                <li><span class="av av-3">R</span><span class="who"><b>Rafael S.</b><small>5 itens · entrega amanhã</small></span><span class="src">E-mail</span><span class="tag tag-work">Separando</span></li>
+                <li><span class="av av-4">C</span><span class="who"><b>Camila T.</b><small>2 itens · entrega sexta</small></span><span class="src">WhatsApp</span><span class="tag tag-ok">Confirmado</span></li>
+              </ul>
+              <div class="mock-toast"><svg class="icon"><use href="#i-check"/></svg> Confirmação enviada ao cliente automaticamente</div>
+            </div>
+          </article>
+
+          <!-- B: Diagnóstico -->
+          <article class="tile tile-b reveal">
+            <div class="mock-stage" aria-hidden="true">
+              <span class="stage-photo" data-photo="assets/img/mockups/diagnostico-mesa.jpg" data-pos="50% 45%"></span>
+            <div class="mock mock-report">
+              <div class="report-head"><svg class="icon"><use href="#i-file"/></svg><span><b>Diagnóstico de processos</b><small>Oportunidades por prioridade</small></span></div>
+              <ul class="report-bars">
+                <li><span>Lançamento de pedidos</span><i style="--w:88%"></i><em>Prioridade 1</em></li>
+                <li><span>Conferência financeira</span><i style="--w:64%"></i><em>Prioridade 2</em></li>
+                <li><span>Relatório mensal</span><i style="--w:46%"></i><em>Prioridade 3</em></li>
+              </ul>
+              <p class="report-foot"><svg class="icon"><use href="#i-eye"/></svg> Não vale automatizar agora: aprovação de descontos</p>
+            </div>
+            </div>
+            <div class="tile-copy">
+              <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg></span>
+              <p class="tile-kicker">Consultoria e diagnóstico</p>
+              <h3>Entender onde o tempo está indo</h3>
+              <p>Olhamos seu cenário com calma, mostramos onde estão as oportunidades e recomendamos os próximos passos, do mais simples ao mais completo.</p>
+              <a href="#contato" class="link-arrow" data-formato="Diagnóstico gratuito">Pedir diagnóstico gratuito <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <!-- C: Integrações -->
+          <article class="tile tile-c reveal">
+            <div class="mock-stage" aria-hidden="true">
+              <span class="stage-photo" data-photo="assets/img/mockups/integracao-estoque.jpg" data-pos="50% 50%"></span>
+            <div class="mock mock-sync">
+              <div class="sync-apps">
+                <span class="app"><svg class="icon"><use href="#i-cart"/></svg>Loja virtual</span>
+                <span class="sync-link"><svg class="icon"><use href="#i-sync"/></svg></span>
+                <span class="app"><svg class="icon"><use href="#i-wallet"/></svg>Financeiro</span>
+                <span class="sync-link"><svg class="icon"><use href="#i-sync"/></svg></span>
+                <span class="app"><svg class="icon"><use href="#i-table"/></svg>Planilha</span>
+              </div>
+              <ul class="sync-log">
+                <li><svg class="icon"><use href="#i-check"/></svg> Venda #1042 enviada ao financeiro</li>
+                <li><svg class="icon"><use href="#i-check"/></svg> Estoque atualizado na planilha</li>
+              </ul>
+            </div>
+            </div>
+            <div class="tile-copy">
+              <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#i-plug"/></svg></span>
+              <p class="tile-kicker">Integrações entre ferramentas</p>
+              <h3>Fazer suas ferramentas conversarem</h3>
+              <p>Integrar é fazer um sistema enviar dados automaticamente para outro. Assim, a mesma informação não é digitada duas vezes.</p>
+              <a href="#contato" class="link-arrow" data-formato="Ainda não sei">Conversar sobre isso <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <!-- D: IA aplicada -->
+          <article class="tile tile-d reveal">
+            <div class="tile-copy">
+              <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span>
+              <p class="tile-kicker">Inteligência artificial aplicada</p>
+              <h3>Usar IA no atendimento e na organização</h3>
+              <p>IA onde ela realmente ajuda: ler, resumir e organizar mensagens e documentos, ou apoiar quem atende. Onde a decisão é importante, uma pessoa revisa.</p>
+              <a href="#contato" class="link-arrow" data-formato="Ainda não sei">Conversar sobre isso <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="mock mock-chat" aria-hidden="true">
+              <aside class="chat-list">
+                <p class="chat-list-head"><span class="wa-mark"><svg class="icon"><use href="#i-whatsapp"/></svg></span><b>WhatsApp</b><span>4</span></p>
+                <div class="conv is-active"><span class="av">M<i class="av-wa"><svg class="icon"><use href="#i-whatsapp"/></svg></i></span><span><b>Marcos A.</b><small>Queria 2 caixas...</small></span><em>agora</em></div>
+                <div class="conv"><span class="av av-2">J<i class="av-wa"><svg class="icon"><use href="#i-whatsapp"/></svg></i></span><span><b>Juliana P.</b><small>Obrigada!</small></span><em>12 min</em></div>
+                <div class="conv"><span class="av av-3">R<i class="av-wa"><svg class="icon"><use href="#i-whatsapp"/></svg></i></span><span><b>Rafael S.</b><small>Qual o prazo?</small></span><em>30 min</em></div>
+                <div class="conv"><span class="av av-4">C<i class="av-wa"><svg class="icon"><use href="#i-whatsapp"/></svg></i></span><span><b>Camila T.</b><small>Enviei o pedido</small></span><em>1 h</em></div>
+              </aside>
+              <div class="chat-pane">
+              <div class="chat-head"><span class="av">M</span><span><b>Marcos A.</b><small>online</small></span><span class="chat-wa"><svg class="icon"><use href="#i-whatsapp"/></svg> WhatsApp</span></div>
+              <div class="chat-body">
+                <p class="msg msg-in">Oi! Queria 2 caixas do produto A e 1 do B, para entregar na sexta. Mesmo endereço da última vez.<time>09:41</time></p>
+                <div class="ai-card">
+                  <p class="ai-label"><svg class="icon"><use href="#i-spark"/></svg> Organizado pela IA · revisar</p>
+                  <dl>
+                    <div><dt>Itens</dt><dd>2× Produto A · 1× Produto B</dd></div>
+                    <div><dt>Entrega</dt><dd>Sexta-feira</dd></div>
+                    <div><dt>Endereço</dt><dd>Cadastro do cliente</dd></div>
+                  </dl>
+                </div>
+                <p class="msg msg-out">Perfeito, Marcos! Pedido anotado. A Ana vai confirmar o valor com você.<time>09:41 <span class="ticks">✓✓</span></time></p>
+                <p class="chat-note"><svg class="icon"><use href="#i-users"/></svg> Conversa encaminhada para a equipe</p>
+              </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- E: Sistemas sob medida -->
+          <article class="tile tile-e reveal">
+            <div class="tile-copy">
+              <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#i-app"/></svg></span>
+              <p class="tile-kicker">Sistemas sob medida</p>
+              <h3>Ter um sistema do jeito que vocês trabalham</h3>
+              <p>Quando nenhum programa pronto atende bem, desenvolvemos ferramentas pensadas para a rotina da sua equipe: painéis, controles internos, portais para clientes.</p>
+              <a href="#contato" class="link-arrow" data-formato="Ainda não sei">Conversar sobre isso <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="mock mock-app" aria-hidden="true">
+              <aside class="app-side">
+                <span class="app-brand"><span class="app-logo">G</span><span class="app-label">Gestão</span></span>
+                <span class="app-nav"><svg class="icon"><use href="#i-app"/></svg><span class="app-label">Início</span></span>
+                <span class="app-nav on"><svg class="icon"><use href="#i-message"/></svg><span class="app-label">Atendimentos</span></span>
+                <span class="app-nav"><svg class="icon"><use href="#i-users"/></svg><span class="app-label">Clientes</span></span>
+                <span class="app-nav"><svg class="icon"><use href="#i-calendar"/></svg><span class="app-label">Agenda</span></span>
+                <span class="app-nav"><svg class="icon"><use href="#i-file"/></svg><span class="app-label">Relatórios</span></span>
+              </aside>
+              <div class="app-main">
+                <div class="app-top">
+                  <div><small>Painel / Atendimentos</small><b>Atendimentos</b></div>
+                  <span class="app-search"><svg class="icon"><use href="#i-search"/></svg>Buscar cliente…</span>
+                  <span class="app-bell"><svg class="icon"><use href="#i-bell"/></svg><i></i></span>
+                  <span class="av app-user">AN</span>
+                </div>
+                <div class="app-kpis">
+                  <div><small>Abertos</small><b>5</b><em class="up">+2 hoje</em></div>
+                  <div><small>Para hoje</small><b>3</b><em>2 visitas</em></div>
+                  <div><small>Concluídos no mês</small><b>28</b><em class="up">+12%</em></div>
+                  <span class="app-new"><svg class="icon"><use href="#i-plus"/></svg>Novo atendimento</span>
+                </div>
+                <div class="kanban">
+                  <div class="col"><p><span class="dot dot-todo"></span>A fazer <span class="count">3</span></p>
+                    <div class="kcard"><span class="ktag ktag-hi">Urgente</span><b>Orçamento · Loja Sol</b><small><svg class="icon"><use href="#i-calendar"/></svg> hoje, 14h <span class="av kav">AN</span></small></div>
+                    <div class="kcard"><span class="ktag">Visita</span><b>Visita técnica · Casa 12</b><small><svg class="icon"><use href="#i-calendar"/></svg> amanhã <span class="av kav av-3">BR</span></small></div>
+                  </div>
+                  <div class="col"><p><span class="dot dot-doing"></span>Em andamento <span class="count">2</span></p>
+                    <div class="kcard kcard-hl"><span class="ktag ktag-doing">Instalação</span><b>Ed. Lago · Sala 402</b><span class="kbar"><i style="width:60%"></i></span><small>60% concluído <span class="av kav av-3">BR</span></small></div>
+                    <div class="kcard"><span class="ktag">Revisão</span><b>Clínica Vida</b><small><svg class="icon"><use href="#i-calendar"/></svg> sexta <span class="av kav">AN</span></small></div>
+                  </div>
+                  <div class="col col-done"><p><span class="dot dot-done"></span>Concluído <span class="count">8</span></p>
+                    <div class="kcard"><span class="ktag ktag-ok">Finalizado</span><b>Manutenção · Padaria</b><small><svg class="icon"><use href="#i-check"/></svg> ontem</small></div>
+                    <div class="kcard"><span class="ktag ktag-ok">Finalizado</span><b>Orçamento · Ótica Rio</b><small><svg class="icon"><use href="#i-check"/></svg> seg</small></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- F: Sites, SEO e GEO -->
+          <article class="tile tile-f reveal">
+            <div class="seo-stage" aria-hidden="true">
+              <div class="mock mock-search" aria-hidden="true">
+                <div class="g-top">
+                  <div class="search-bar"><svg class="icon g-icon"><use href="#i-google"/></svg><span>automação de processos em Londrina</span><svg class="icon"><use href="#i-search"/></svg></div>
+                </div>
+                <div class="search-tabs"><span class="on">Todas</span><span>Maps</span><span>Imagens</span><span>Notícias</span></div>
+                <p class="search-count">Aproximadamente 1.240.000 resultados</p>
+                <div class="search-result">
+                  <div class="res-site"><span class="res-fav res-fav-img"><img src="assets/img/favicon.png" alt=""></span><span><b>Takeizi</b><small>https://www.takeizi.com.br</small></span></div>
+                  <p class="res-title">Takeizi | IA, automação e sistemas sob medida em Londrina</p>
+                  <p class="res-desc">Ajudamos pequenas e médias empresas a simplificar processos com inteligência artificial, automações e integrações. Diagnóstico gratuito.</p>
+                  <p class="res-links"><span>Soluções</span><span>Como funciona</span><span>Contato</span></p>
+                </div>
+                <div class="search-result is-faded">
+                  <div class="res-site"><span class="res-fav res-fav-2">O</span><span><b>Outra empresa</b><small>outraempresa.com.br</small></span></div>
+                  <p class="res-title">Serviços de tecnologia</p>
+                </div>
+              </div>
+              <div class="mock mock-maps">
+                <div class="map">
+                  <span class="map-park"></span>
+                  <span class="map-pin map-pin-b"><i>B</i></span>
+                  <span class="map-pin map-pin-c"><i>C</i></span>
+                  <span class="map-pin map-pin-a"><i>A</i></span>
+                </div>
+                <p class="maps-title">Locais em Londrina</p>
+                <ul class="maps-list">
+                  <li class="is-top"><span class="maps-letter">A</span><span><b>Takeizi</b><small>Tecnologia para empresas · Londrina, PR</small><em>Ver rota · Ligar · Site</em></span></li>
+                  <li><span class="maps-letter">B</span><span><b>Empresa B</b><small>Serviço · Londrina, PR</small></span></li>
+                  <li><span class="maps-letter">C</span><span><b>Empresa C</b><small>Serviço · Londrina, PR</small></span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="tile-copy">
+              <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span>
+              <p class="tile-kicker">Sites, SEO e GEO</p>
+              <h3>Ser encontrado no Google e nas IAs</h3>
+              <p class="tile-question">Quando alguém procura o que você vende no Google, no Maps ou no ChatGPT, encontra a sua empresa?</p>
+              <p>Criamos e ajustamos sites para aparecerem melhor nas buscas, no mapa e nas respostas das inteligências artificiais, sem prometer posições garantidas. E o contato chega organizado onde precisa.</p>
+              <ul class="tile-tags" aria-label="O que está incluído">
+                <li><b>SEO</b> otimização para o Google</li>
+                <li><b>GEO</b> otimização para IAs</li>
+                <li>Sites rápidos</li>
+                <li>Perfil da Empresa no Google</li>
+              </ul>
+              <a href="#contato" class="btn btn-primary" data-formato="Ainda não sei">Quero ser encontrado <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <!-- G: Loja virtual -->
+          <article class="tile tile-g reveal">
+            <div class="tile-copy">
+              <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg></span>
+              <p class="tile-kicker">Lojas virtuais</p>
+              <h3>Vender pela internet com tudo conectado</h3>
+              <p>Loja virtual ligada ao seu estoque, ao financeiro e ao atendimento. O pedido entra e já segue o processo, sem ninguém digitar de novo.</p>
+              <a href="#contato" class="link-arrow" data-formato="Ainda não sei">Conversar sobre isso <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="mock mock-store" aria-hidden="true">
+              <div class="mock-bar"><span class="dots"><i></i><i></i><i></i></span><span class="mock-url">sualoja.com.br</span></div>
+              <div class="store-nav"><b>Sua Loja</b><span>Novidades</span><span>Mais vendidos</span><span>Ofertas</span><svg class="icon"><use href="#i-cart"/></svg></div>
+              <div class="site-hero">
+                <span class="site-hero-photo" data-photo="assets/img/mockups/loja-banner.jpg" data-pos="80% 62%"></span>
+                <span class="site-hero-text"><b>Frete e prazo claros<br>em todos os produtos</b></span>
+                <span class="site-btn">Ver produtos</span>
+              </div>
+              <div class="store-grid">
+                <div class="prod"><span class="prod-img" data-photo="assets/img/mockups/produto-1.jpg"><svg class="icon"><use href="#i-cart"/></svg><em class="prod-badge">Novo</em></span><small>Frasco 250 ml</small><b>R$ 49,90</b><span class="prod-buy">Comprar</span></div>
+                <div class="prod"><span class="prod-img" data-photo="assets/img/mockups/produto-2.jpg"><svg class="icon"><use href="#i-cart"/></svg></span><small>Kit presente</small><b>R$ 89,90</b><span class="prod-buy">Comprar</span></div>
+                <div class="prod"><span class="prod-img" data-photo="assets/img/mockups/produto-3.jpg"><svg class="icon"><use href="#i-cart"/></svg></span><small>Caneca azul</small><b>R$ 34,90</b><span class="prod-buy">Comprar</span></div>
+                <div class="prod"><span class="prod-img" data-photo="assets/img/mockups/produto-4.jpg"><svg class="icon"><use href="#i-cart"/></svg><em class="prod-badge">Frete grátis</em></span><small>Caderno A5</small><b>R$ 39,90</b><span class="prod-buy">Comprar</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. COMO FUNCIONA ============ -->
+    <section class="section" id="como-funciona" aria-labelledby="como-titulo">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Como funciona</p>
+          <h2 id="como-titulo" class="section-title">Primeiro entendemos. Depois construímos.</h2>
+          <p class="section-sub">Todo projeto começa pela compreensão do seu processo e das necessidades do negócio, não pela tecnologia.</p>
+        </div>
+
+        <div class="process-layout">
+        <!-- Foto opcional: aparece automaticamente quando o arquivo existir na pasta assets/img/fotos/ -->
+        <figure class="process-photo reveal" data-photo="assets/img/fotos/processo-reuniao.jpg" data-pos="50% 52%" data-alt="Duas pessoas mapeando um processo de trabalho com notas adesivas e um notebook"></figure>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="big-num" aria-hidden="true">01</span>
+            <h3>Entender o processo</h3>
+            <p>Conversamos com você e, se fizer sentido, com quem executa a tarefa no dia a dia. Queremos ver como o trabalho acontece de verdade.</p>
+          </li>
+          <li class="step reveal">
+            <span class="big-num" aria-hidden="true">02</span>
+            <h3>Mapear oportunidades</h3>
+            <p>Identificamos onde estão os gargalos, o que vale a pena melhorar primeiro e o que é melhor deixar como está.</p>
+          </li>
+          <li class="step reveal">
+            <span class="big-num" aria-hidden="true">03</span>
+            <h3>Propor uma solução</h3>
+            <p>Você recebe uma proposta clara: o que será feito, em quais etapas, com estimativa de prazo e investimento, antes de qualquer compromisso.</p>
+          </li>
+          <li class="step reveal">
+            <span class="big-num" aria-hidden="true">04</span>
+            <h3>Implementar e acompanhar</h3>
+            <p>Construímos, testamos junto com sua equipe e acompanhamos o uso no dia a dia para fazer os ajustes necessários.</p>
+          </li>
+        </ol>
+        </div>
+
+        <div class="honest-note reveal">
+          <svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg>
+          <p><strong>Às vezes a melhor solução é simples.</strong> Pode ser um ajuste no processo ou uma ferramenta que você já tem. Se for o caso, a gente fala, mesmo que isso signifique um projeto menor.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. EXEMPLOS ============ -->
+    <section class="section section-tint" id="exemplos" aria-labelledby="exemplos-titulo">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Exemplos de aplicação</p>
+          <h2 id="exemplos-titulo" class="section-title">Como isso pode funcionar na prática</h2>
+          <p class="section-sub">Para ficar mais concreto, veja algumas situações comuns e o tipo de solução que poderia ser pensada para cada uma.</p>
+        </div>
+
+        <!-- Quando houver projetos reais com autorização dos clientes, substitua ou complemente estes cenários
+             por cases reais (empresa, desafio, solução e depoimento autorizado).
+             Fotos: salve os arquivos em assets/img/fotos/ com os nomes indicados em data-photo.
+             Elas aparecem automaticamente no topo de cada card; sem o arquivo, o espaço fica oculto. -->
+        <div class="examples" data-carousel aria-label="Exemplos de aplicação">
+          <article class="example reveal">
+            <div class="example-photo" data-photo="assets/img/fotos/exemplo-distribuidora.jpg" data-pos="53% 42%" data-alt="Funcionária de uma distribuidora conferindo pedidos no celular entre prateleiras de caixas"></div>
+            <div class="example-media" aria-hidden="true">
+              <span class="em-node"><svg class="icon"><use href="#i-whatsapp"/></svg><small>Pedido no WhatsApp</small></span>
+              <span class="em-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+              <span class="em-node em-core"><svg class="icon"><use href="#i-spark"/></svg><small>Dados organizados</small></span>
+              <span class="em-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+              <span class="em-node"><svg class="icon"><use href="#i-table"/></svg><small>Registro do pedido</small></span>
+            </div>
+            <div class="example-body">
+              <p class="example-tag">Exemplo · Distribuidora</p>
+              <h3>Pedidos chegando por WhatsApp e digitados à mão</h3>
+              <dl>
+                <div><dt>Situação</dt><dd>A equipe lê cada mensagem e copia os itens para uma planilha. Em dias cheios, pedidos atrasam ou saem com erro.</dd></div>
+                <div><dt>Solução possível</dt><dd>Um fluxo que organiza os dados do pedido e os registra automaticamente, deixando para a equipe apenas a conferência.</dd></div>
+                <div><dt>O que pode mudar</dt><dd>Menos digitação, menos risco de erro de transcrição e uma visão única dos pedidos do dia.</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="example reveal">
+            <div class="example-photo" data-photo="assets/img/fotos/exemplo-escritorio.jpg" data-pos="48% 45%" data-alt="Profissional de um escritório organizando documentos de clientes ao lado do notebook"></div>
+            <div class="example-media" aria-hidden="true">
+              <span class="em-node"><svg class="icon"><use href="#i-mail"/></svg><small>Anexo por e-mail</small></span>
+              <span class="em-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+              <span class="em-node em-core"><svg class="icon"><use href="#i-spark"/></svg><small>Tipo identificado</small></span>
+              <span class="em-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+              <span class="em-node"><svg class="icon"><use href="#i-files"/></svg><small>Pasta do cliente</small></span>
+            </div>
+            <div class="example-body">
+              <p class="example-tag">Exemplo · Escritório de serviços</p>
+              <h3>Documentos de clientes chegando por e-mail</h3>
+              <dl>
+                <div><dt>Situação</dt><dd>Alguém abre cada anexo, identifica o tipo de documento, renomeia e salva na pasta certa.</dd></div>
+                <div><dt>Solução possível</dt><dd>IA para identificar o tipo de documento e sugerir onde arquivar, com revisão da equipe antes de concluir.</dd></div>
+                <div><dt>O que pode mudar</dt><dd>A triagem deixa de ser manual e os documentos ficam mais fáceis de encontrar.</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="example reveal">
+            <div class="example-photo" data-photo="assets/img/fotos/exemplo-loja-online.jpg" data-pos="58% 50%" data-alt="Dona de loja online embalando produtos para envio, com o notebook aberto ao lado"></div>
+            <div class="example-media" aria-hidden="true">
+              <span class="em-node"><svg class="icon"><use href="#i-cart"/></svg><small>Venda na loja</small></span>
+              <span class="em-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+              <span class="em-node em-core"><svg class="icon"><use href="#i-plug"/></svg><small>Integração</small></span>
+              <span class="em-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+              <span class="em-node"><svg class="icon"><use href="#i-wallet"/></svg><small>Financeiro</small></span>
+            </div>
+            <div class="example-body">
+              <p class="example-tag">Exemplo · Loja com vendas online</p>
+              <h3>Vendas de um lado, financeiro do outro</h3>
+              <dl>
+                <div><dt>Situação</dt><dd>Toda semana alguém exporta as vendas da plataforma e lança uma a uma no controle financeiro.</dd></div>
+                <div><dt>Solução possível</dt><dd>Uma integração que envia cada venda para o financeiro assim que ela acontece.</dd></div>
+                <div><dt>O que pode mudar</dt><dd>Informações atualizadas sem esforço extra e menos tempo gasto com conferências.</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="example reveal">
+            <div class="example-photo" data-photo="assets/img/fotos/exemplo-servicos.jpg" data-pos="62% 36%" data-alt="Atendente de uma empresa de serviços acompanhando agendamentos de clientes em um tablet"></div>
+            <div class="example-media" aria-hidden="true">
+              <span class="em-node"><svg class="icon"><use href="#i-table"/></svg><small>Planilhas soltas</small></span>
+              <span class="em-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+              <span class="em-node em-core"><svg class="icon"><use href="#i-app"/></svg><small>Sistema sob medida</small></span>
+              <span class="em-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+              <span class="em-node"><svg class="icon"><use href="#i-bell"/></svg><small>Lembretes</small></span>
+            </div>
+            <div class="example-body">
+              <p class="example-tag">Exemplo · Prestador de serviços</p>
+              <h3>Atendimentos controlados em planilhas e anotações</h3>
+              <dl>
+                <div><dt>Situação</dt><dd>Cada pessoa tem seu jeito de anotar. Fica difícil saber em que etapa está cada cliente e quem deve agir.</dd></div>
+                <div><dt>Solução possível</dt><dd>Um sistema simples, sob medida, com as etapas do atendimento, responsáveis e lembretes.</dd></div>
+                <div><dt>O que pode mudar</dt><dd>Todos enxergam o mesmo quadro e menos clientes ficam sem retorno.</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SEGMENTOS ============ -->
+    <section class="section section-dark" id="segmentos" aria-labelledby="segmentos-titulo">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow-on-dark">Segmentos</p>
+          <h2 id="segmentos-titulo" class="section-title">Segmentos que ajudamos a evoluir</h2>
+          <p class="section-sub">Processos que emperram aparecem em todo tipo de negócio. Veja alguns segmentos em que automação, IA e sistemas sob medida costumam fazer diferença, e o que geralmente dá para melhorar.</p>
+        </div>
+        <ul class="segments" data-carousel aria-label="Segmentos">
+          <li class="seg reveal">
+            <span class="seg-photo" data-photo="assets/img/segmentos/clinicas.jpg" data-alt="" data-pos="32% 50%"></span>
+            <svg class="icon seg-ico" aria-hidden="true"><use href="#i-health"/></svg>
+            <span class="seg-text"><b>Clínicas e consultórios</b><small>Agendas, confirmações e retornos</small></span>
+          </li>
+          <li class="seg reveal">
+            <span class="seg-photo" data-photo="assets/img/segmentos/distribuidoras.jpg" data-alt=""></span>
+            <svg class="icon seg-ico" aria-hidden="true"><use href="#i-truck"/></svg>
+            <span class="seg-text"><b>Distribuidoras e atacados</b><small>Pedidos, estoque e entregas</small></span>
+          </li>
+          <li class="seg reveal">
+            <span class="seg-photo" data-photo="assets/img/segmentos/industrias.jpg" data-alt=""></span>
+            <svg class="icon seg-ico" aria-hidden="true"><use href="#i-factory"/></svg>
+            <span class="seg-text"><b>Indústrias</b><small>Produção, compras e controles</small></span>
+          </li>
+          <li class="seg reveal">
+            <span class="seg-photo" data-photo="assets/img/segmentos/imobiliarias.jpg" data-alt=""></span>
+            <svg class="icon seg-ico" aria-hidden="true"><use href="#i-home"/></svg>
+            <span class="seg-text"><b>Imobiliárias</b><small>Contratos, vistorias e atendimento</small></span>
+          </li>
+          <li class="seg reveal">
+            <span class="seg-photo" data-photo="assets/img/segmentos/lojas.jpg" data-alt=""></span>
+            <svg class="icon seg-ico" aria-hidden="true"><use href="#i-cart"/></svg>
+            <span class="seg-text"><b>Lojas e e-commerce</b><small>Vendas online e estoque</small></span>
+          </li>
+          <li class="seg reveal">
+            <span class="seg-photo" data-photo="assets/img/segmentos/hospitais.jpg" data-alt=""></span>
+            <svg class="icon seg-ico" aria-hidden="true"><use href="#i-hospital"/></svg>
+            <span class="seg-text"><b>Hospitais</b><small>Comunicação entre setores, faturamento e relatórios</small></span>
+          </li>
+          <li class="seg reveal">
+            <span class="seg-photo" data-photo="assets/img/segmentos/contabilidade.jpg" data-alt=""></span>
+            <svg class="icon seg-ico" aria-hidden="true"><use href="#i-file"/></svg>
+            <span class="seg-text"><b>Escritórios de contabilidade</b><small>Documentos e prazos dos clientes</small></span>
+          </li>
+          <li class="seg reveal">
+            <span class="seg-photo" data-photo="assets/img/segmentos/advocacia.jpg" data-alt=""></span>
+            <svg class="icon seg-ico" aria-hidden="true"><use href="#i-scale"/></svg>
+            <span class="seg-text"><b>Escritórios de advocacia</b><small>Prazos, processos e documentos</small></span>
+          </li>
+          <li class="seg reveal">
+            <span class="seg-photo" data-photo="assets/img/segmentos/servicos.jpg" data-alt=""></span>
+            <svg class="icon seg-ico" aria-hidden="true"><use href="#i-tool"/></svg>
+            <span class="seg-text"><b>Prestadores de serviço</b><small>Orçamentos, agenda e ordens de serviço</small></span>
+          </li>
+          <li class="seg reveal">
+            <span class="seg-photo" data-photo="assets/img/segmentos/restaurantes.jpg" data-alt=""></span>
+            <svg class="icon seg-ico" aria-hidden="true"><use href="#i-food"/></svg>
+            <span class="seg-text"><b>Bares e restaurantes</b><small>Pedidos, delivery e reservas</small></span>
+          </li>
+          <li class="seg reveal">
+            <span class="seg-photo" data-photo="assets/img/segmentos/franquias.jpg" data-alt=""></span>
+            <svg class="icon seg-ico" aria-hidden="true"><use href="#i-store"/></svg>
+            <span class="seg-text"><b>Franquias e redes</b><small>O mesmo padrão em todas as unidades</small></span>
+          </li>
+          <li class="seg seg-other reveal">
+            <a href="#contato" data-formato="Ainda não sei">
+              <span class="seg-plus"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+              <span class="seg-text"><b>Outro segmento?</b><small>Conte como funciona o seu</small></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 6. FORMATOS DE TRABALHO ============ -->
+    <section class="section" id="formatos" aria-labelledby="formatos-titulo">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <p class="eyebrow">Formatos</p>
+            <h2 id="formatos-titulo" class="section-title">Como podemos trabalhar juntos</h2>
+          </div>
+          <p class="section-sub">Quatro formatos, do primeiro diagnóstico ao projeto completo, e você pode começar por qualquer um. O diagnóstico é gratuito. Nos demais, o valor depende do escopo e vem em uma proposta por escrito, antes de qualquer compromisso.</p>
+        </div>
+
+        <!-- Durações e entregáveis podem ser detalhados aqui quando estiverem definidos (ex.: "conversa de 30 minutos"). -->
+        <div class="plans">
+          <article class="plan reveal">
+            <p class="plan-num">01</p>
+            <h3>Diagnóstico gratuito</h3>
+            <p class="plan-meta">Uma conversa sobre o seu processo</p>
+            <p class="plan-for">Para saber se automação ou IA fazem sentido no seu caso antes de investir.</p>
+            <ul class="plan-list">
+              <li>Conversa sobre como o processo funciona hoje</li>
+              <li>Os pontos com mais potencial de melhoria</li>
+              <li>O que não vale a pena automatizar agora</li>
+            </ul>
+            <div class="plan-foot">
+              <p class="plan-price plan-free">Sem custo</p>
+              <a href="#contato" class="btn btn-primary btn-block" data-formato="Diagnóstico gratuito">Pedir diagnóstico <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="plan reveal">
+            <p class="plan-num">02</p>
+            <h3>Consultoria e mapeamento</h3>
+            <p class="plan-meta">Análise detalhada e recomendações por escrito</p>
+            <p class="plan-for">Para decidir o que fazer primeiro e quanto isso deve custar.</p>
+            <ul class="plan-list">
+              <li>Conversas com quem executa o processo</li>
+              <li>Relatório com a abordagem recomendada</li>
+              <li>Roteiro de implementação em etapas</li>
+              <li>Estimativa de esforço e investimento</li>
+            </ul>
+            <div class="plan-foot">
+              <p class="plan-price">Proposta sob medida</p>
+              <a href="https://wa.me/5543984479356?text=Ol%C3%A1%2C%20Takeizi!%20Tenho%20interesse%20em%20uma%20consultoria%20para%20mapear%20os%20processos%20da%20minha%20empresa." class="btn btn-soft btn-block" target="_blank" rel="noopener noreferrer">Agendar consultoria <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+            </div>
+          </article>
+
+          <article class="plan plan-highlight reveal">
+            <p class="plan-num">03 <span class="plan-badge">Bom para começar</span></p>
+            <h3>Projeto piloto</h3>
+            <p class="plan-meta">Uma solução funcionando em um processo real</p>
+            <p class="plan-for">Para testar a solução com dados e pessoas reais antes de ampliar.</p>
+            <ul class="plan-list">
+              <li>Solução funcional em um processo escolhido</li>
+              <li>Conectada às ferramentas que vocês já usam</li>
+              <li>Ajustes feitos junto com a equipe</li>
+              <li>Base clara para decidir os próximos passos</li>
+            </ul>
+            <div class="plan-foot">
+              <p class="plan-price">Proposta sob medida</p>
+              <a href="https://wa.me/5543984479356?text=Ol%C3%A1%2C%20Takeizi!%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20piloto%20para%20um%20processo%20da%20minha%20empresa." class="btn btn-primary btn-block" target="_blank" rel="noopener noreferrer">Começar um piloto <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+            </div>
+          </article>
+
+          <article class="plan reveal">
+            <p class="plan-num">04</p>
+            <h3>Projeto completo</h3>
+            <p class="plan-meta">Escopo e prazo definidos na proposta</p>
+            <p class="plan-for">Para levar a solução à operação inteira, com integrações e equipe preparada.</p>
+            <ul class="plan-list">
+              <li>Solução sob medida para a operação</li>
+              <li>Integração com sistema de gestão (ERP), CRM e planilhas</li>
+              <li>Testes antes de entrar em uso</li>
+              <li>Treinamento e acompanhamento da equipe</li>
+            </ul>
+            <div class="plan-foot">
+              <p class="plan-price">Proposta sob medida</p>
+              <a href="https://wa.me/5543984479356?text=Ol%C3%A1%2C%20Takeizi!%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20completo%20para%20a%20minha%20empresa." class="btn btn-soft btn-block" target="_blank" rel="noopener noreferrer">Falar sobre o projeto <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+            </div>
+          </article>
+        </div>
+        <p class="plans-note reveal"><abbr title="Enterprise Resource Planning">ERP</abbr> é o sistema de gestão da empresa (estoque, financeiro, notas). <abbr title="Customer Relationship Management">CRM</abbr> é onde ficam os contatos e o histórico de clientes.</p>
+      </div>
+    </section>
+
+    <!-- ============ 7. SOBRE ============ -->
+    <section class="section section-tint" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">Sobre a Takeizi</p>
+          <h2 id="sobre-titulo" class="section-title section-title-left">Tecnologia a serviço da forma como sua empresa trabalha</h2>
+          <p>A Takeizi está há mais de 7 anos no mercado. Começamos desenvolvendo sites para empresas e, hoje, ampliamos esse trabalho para olhar também os processos por trás do negócio: as tarefas que tomam tempo, as informações que se perdem e as etapas que poderiam ser mais simples.</p>
+          <p>Nosso jeito de trabalhar é próximo e prático. Antes de falar de ferramentas, queremos entender a realidade da sua empresa, o tamanho da sua equipe e o que faz sentido para o seu momento.</p>
+
+          <ul class="values">
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>
+              <div><strong>Próxima</strong><span>Conversa clara e acompanhamento do início ao fim.</span></div>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>
+              <div><strong>Prática</strong><span>Soluções que sua equipe consegue usar no dia a dia.</span></div>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-steps"/></svg>
+              <div><strong>Na medida certa</strong><span>Começar pequeno e evoluir aos poucos também é um caminho.</span></div>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg>
+              <div><strong>Transparente</strong><span>Escopo, prazos e valores claros antes de começar.</span></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="about-media reveal">
+          <div class="about-card">
+            <div class="about-card-top">
+              <img src="assets/img/logo-takeizi.svg" alt="" class="about-card-logo" width="120" height="32">
+              <span class="about-card-place"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Londrina, PR</span>
+            </div>
+            <p class="about-card-num"><span>+7</span> anos no mercado</p>
+            <p class="about-card-sub">Ajudando empresas a usar a tecnologia a seu favor.</p>
+            <ol class="journey" aria-label="Nossa trajetória">
+              <li><span class="journey-dot"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></span><div><small>Onde começamos</small><b>Sites para empresas</b></div></li>
+              <li><span class="journey-dot"><svg class="icon" aria-hidden="true"><use href="#i-app"/></svg></span><div><small>Depois</small><b>Integrações e sistemas sob medida</b></div></li>
+              <li class="is-now"><span class="journey-dot"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><div><small>Hoje</small><b>Processos, automação e IA aplicada</b></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============ 8. PERGUNTAS FREQUENTES ============ -->
+    <section class="section" id="duvidas" aria-labelledby="duvidas-titulo">
+      <div class="container faq-grid">
+        <div class="section-head section-head-left reveal">
+          <p class="eyebrow">Perguntas frequentes</p>
+          <h2 id="duvidas-titulo" class="section-title section-title-left">Dúvidas comuns antes da primeira conversa</h2>
+          <p class="section-sub">Não encontrou sua pergunta? Escreva para a gente: será um prazer explicar.</p>
+          <a href="#contato" class="btn btn-primary">Fazer uma pergunta</a>
+        </div>
+
+        <div class="faq reveal">
+          <details>
+            <summary>Preciso chegar sabendo qual tecnologia ou solução quero?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <div class="faq-body"><p>Não. Basta contar qual tarefa ou processo você gostaria de melhorar. Entender o problema e indicar o caminho mais adequado é justamente parte do nosso trabalho.</p></div>
+          </details>
+          <details>
+            <summary>O diagnóstico é gratuito mesmo?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <div class="faq-body"><p>Sim. A conversa de diagnóstico não tem custo nem obrigação de contratar. A ideia é você entender se vale a pena melhorar aquele processo e qual seria o caminho, antes de investir qualquer valor.</p></div>
+          </details>
+          <details>
+            <summary>Quanto custa um projeto?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <div class="faq-body"><p>Depende do tamanho e da complexidade do que será feito. Por isso, primeiro entendemos o seu processo e, depois, apresentamos uma proposta com escopo e valores definidos. Nada começa sem a sua aprovação.</p></div>
+          </details>
+          <details>
+            <summary>Quanto tempo leva?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <div class="faq-body"><p>Também varia conforme o projeto. A estimativa de prazo faz parte da proposta. Quando possível, dividimos o trabalho em etapas menores, como um projeto piloto, para que sua equipe comece a usar as melhorias mais cedo.</p></div>
+          </details>
+          <details>
+            <summary>Como funciona o primeiro contato?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <div class="faq-body"><p>Você nos conta o desafio pelo formulário desta página, pelo WhatsApp ou por e-mail. Em seguida, combinamos a conversa de diagnóstico para entender melhor o cenário e tirar suas dúvidas. Depois disso, você decide se quer seguir.</p></div>
+          </details>
+          <details>
+            <summary>Minha empresa é pequena. Faz sentido para mim?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <div class="faq-body"><p>Sim. Muitas melhorias são simples e podem começar pequenas, como automatizar uma única tarefa que se repete toda semana. O projeto é pensado para o tamanho e o momento da sua empresa.</p></div>
+          </details>
+          <details>
+            <summary>Vou precisar trocar os sistemas que já uso?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <div class="faq-body"><p>Não necessariamente. Sempre que possível, aproveitamos as ferramentas que você já usa e fazemos com que elas funcionem melhor juntas. Só sugerimos algo novo quando realmente faz diferença.</p></div>
+          </details>
+          <details>
+            <summary>A inteligência artificial é segura para os dados da minha empresa?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <div class="faq-body"><p>Tratamos isso desde o início do projeto: avaliamos quais dados estão envolvidos, quem precisa ter acesso e quais ferramentas são adequadas para o seu caso. E, se a IA não for a melhor opção para um processo, dizemos isso com clareza.</p></div>
+          </details>
+          <details>
+            <summary>Vocês ainda criam sites?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <div class="faq-body"><p>Sim. Sites e páginas continuam fazendo parte do nosso trabalho, e muitas vezes se conectam com as automações e os sistemas que desenvolvemos.</p></div>
+          </details>
+          <details>
+            <summary>E depois que a solução estiver pronta?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <div class="faq-body"><p>Acompanhamos o uso no início para fazer ajustes. As condições de suporte e de evolução da solução são combinadas na proposta, de acordo com o que fizer sentido para você.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. CONTATO ============ -->
+    <section class="section contact" id="contato" aria-labelledby="contato-titulo">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Contato</p>
+          <h2 id="contato-titulo" class="section-title section-title-left">Conte qual processo você gostaria de melhorar</h2>
+          <p>Não precisa usar termos técnicos nem ter uma ideia pronta. Descreva com suas palavras o que hoje toma tempo, dá trabalho ou gera retrabalho. A gente retorna para combinar o seu diagnóstico gratuito.</p>
+
+          <ul class="channels">
+            <li>
+              <a href="https://wa.me/5543984479356?text=Ol%C3%A1%2C%20Takeizi!%20Gostaria%20de%20conversar%20sobre%20um%20processo%20da%20minha%20empresa." target="_blank" rel="noopener noreferrer">
+                <span class="channel-ico"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
+                <span><small>WhatsApp</small>+55 (43) 98447-9356</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:atendimento@takeizi.com.br">
+                <span class="channel-ico"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                <span><small>E-mail</small>atendimento@takeizi.com.br</span>
+              </a>
+            </li>
+            <li>
+              <div class="channel-static">
+                <span class="channel-ico"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+                <span><small>Endereço</small>Av. Higienópolis, 1601 · Guanabara · Londrina, PR · 86015-010</span>
+              </div>
+            </li>
+          </ul>
+
+          <ul class="social" aria-label="Redes sociais">
+            <li><a href="https://www.instagram.com/takeizii/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Takeizi"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/company/takeizi" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn da Takeizi"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+            <li><a href="https://www.facebook.com/takeizii/" target="_blank" rel="noopener noreferrer" aria-label="Facebook da Takeizi"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+          </ul>
+        </div>
+
+        <!-- Formulário: hoje, ao enviar, abre o WhatsApp com a mensagem pronta.
+             Para receber por e-mail/CRM, aponte o envio para o seu serviço de formulários em assets/js/main.js. -->
+        <form class="contact-form reveal" id="form-contato" novalidate>
+          <h3>Peça seu diagnóstico gratuito</h3>
+          <p class="form-hint">Leva menos de dois minutos. Campos com <span aria-hidden="true">*</span><span class="sr-only">asterisco</span> são obrigatórios.</p>
+
+          <div class="field">
+            <label for="nome">Seu nome <span aria-hidden="true">*</span></label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required>
+            <p class="field-error" id="nome-erro" hidden>Informe seu nome.</p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="empresa">Empresa <span class="optional">(opcional)</span></label>
+              <input id="empresa" name="empresa" type="text" autocomplete="organization">
+            </div>
+            <div class="field">
+              <label for="formato">Por onde quer começar? <span class="optional">(opcional)</span></label>
+              <select id="formato" name="formato">
+                <option>Ainda não sei</option>
+                <option>Diagnóstico gratuito</option>
+                <option>Consultoria e mapeamento</option>
+                <option>Projeto piloto</option>
+                <option>Projeto completo</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="retorno">WhatsApp ou e-mail para retorno <span aria-hidden="true">*</span></label>
+            <input id="retorno" name="retorno" type="text" autocomplete="email" inputmode="email" required aria-describedby="retorno-ajuda">
+            <p class="field-help" id="retorno-ajuda">Use o canal em que prefere ser contatado.</p>
+            <p class="field-error" id="retorno-erro" hidden>Informe um WhatsApp ou e-mail para retornarmos.</p>
+          </div>
+
+          <div class="field">
+            <label for="desafio">Qual processo ou tarefa você gostaria de melhorar? <span aria-hidden="true">*</span></label>
+            <textarea id="desafio" name="desafio" rows="5" required placeholder="Ex.: Recebemos pedidos por WhatsApp e alguém precisa digitar tudo numa planilha. Em dias cheios, acabamos errando ou atrasando."></textarea>
+            <p class="field-error" id="desafio-erro" hidden>Conte rapidamente qual é o desafio.</p>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block">
+            Enviar e iniciar a conversa
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+          <p class="form-privacy">Ao enviar, abriremos o WhatsApp com sua mensagem pronta. Usamos seus dados apenas para responder ao seu contato. Veja a <a href="privacidade.html">Política de Privacidade</a>.</p>
+
+          <div class="form-success" id="form-sucesso" role="status" aria-live="polite" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
             <div>
-                <div class="accordion accordion-flush" id="accordionFaq">
-                </div>
+              <strong>Mensagem pronta!</strong>
+              <p>Se o WhatsApp não abriu, <a id="form-wa-link" href="#" target="_blank" rel="noopener noreferrer">clique aqui</a> ou escreva para <a href="mailto:atendimento@takeizi.com.br">atendimento@takeizi.com.br</a>.</p>
             </div>
-        </div>
+          </div>
+        </form>
+      </div>
     </section>
+  </main>
 
-    <section id="footer" class="section footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-3 col-md-3 col-12">
-                    <div class="footer-logo">
-                        <img id="logo" src="./img/logo1.svg" alt="Takeizi">
-                    </div>
-                    <div class="contact-info mt-4">
-                        Buscamos ajudar as empresas a se posicionarem em um mundo digital. Sua empresa e você no
-                        topo!
-                    </div>
-                </div>
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/img/logo-takeizi.svg" alt="Takeizi" width="140" height="31" loading="lazy">
+        <p>Ajudamos empresas a simplificar processos com inteligência artificial, automações, integrações e software sob medida.</p>
+      </div>
+      <nav aria-label="Links do rodapé">
+        <h2 class="footer-title">Navegação</h2>
+        <ul>
+          <li><a href="#solucoes">Soluções</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#exemplos">Exemplos</a></li>
+          <li><a href="#formatos">Formatos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#duvidas">Perguntas frequentes</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">Contato</h2>
+        <ul>
+          <li><a href="https://wa.me/5543984479356" target="_blank" rel="noopener noreferrer">WhatsApp: <span class="footer-nowrap">+55 (43) 98447-9356</span></a></li>
+          <li><a href="mailto:atendimento@takeizi.com.br" class="footer-nowrap">atendimento@takeizi.com.br</a></li>
+          <li>Londrina, PR</li>
+        </ul>
+      </div>
+      <div class="footer-cta">
+        <h2 class="footer-title">Tem um processo para melhorar?</h2>
+        <a href="#contato" class="btn btn-primary" data-formato="Diagnóstico gratuito">Diagnóstico gratuito</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> Takeizi. Todos os direitos reservados.</p>
+      <!-- Inclua aqui o CNPJ, se desejar. -->
+      <span class="footer-legal"><a href="privacidade.html">Política de Privacidade</a> · <button type="button" class="cookie-prefs" data-cookie-prefs>Preferências de cookies</button></span>
+      <a href="#topo" class="back-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
 
-                <div class="col-lg-3 col-md-3 col-12">
-                    <div class="single-footer f-link">
-                        <h5>Menu rápido</h5>
-                        <ul>
-                            <li class="active"><a href="#">Início</a></li>
-                            <li><a href="#servicos">Serviços</a></li>
-                            <li><a href="#sobre">Sobre</a></li>
-                            <li><a href="#faq">FAQ</a></li>
-                        </ul>
-                    </div>
-                </div>
+  <!-- Aviso de cookies: aparece até a pessoa escolher. A escolha fica salva no navegador
+       e pode ser revista em "Preferências de cookies", no rodapé. -->
+  <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Aviso de cookies" hidden>
+    <div class="cookie-text">
+      <p class="cookie-title">Este site usa cookies</p>
+      <p>Usamos cookies do Google Analytics e do Microsoft Clarity para entender como o site é usado e melhorar a sua experiência. Eles só são ativados se você aceitar. <a href="privacidade.html#cookies">Saiba mais</a>.</p>
+    </div>
+    <div class="cookie-actions">
+      <button type="button" class="btn btn-soft btn-sm" data-cookie="recusado">Recusar</button>
+      <button type="button" class="btn btn-primary btn-sm" data-cookie="aceito">Aceitar</button>
+    </div>
+  </div>
 
-                <div class="col-lg-3 col-md-3 col-12">
-                    <div class="single-footer f-link">
-                        <h5>Dúvidas frequentes</h5>
-                        <ul>
-                            <li class="nav-item"><a href="#faq">Preciso investir em um site responsivo?</a></li>
-                            <li class="nav-item"><a href="#faq">Devo me preocupar com a sua usabilidade do meu site?</a></li>
-                            <li class="nav-item"><a href="#faq">Terei algum custo recorrente?</a></li>
+  <!-- Botão flutuante de WhatsApp -->
+  <a class="wa-float" href="https://wa.me/5543984479356?text=Ol%C3%A1%2C%20Takeizi!%20Gostaria%20de%20conversar%20sobre%20um%20processo%20da%20minha%20empresa." target="_blank" rel="noopener noreferrer" aria-label="Conversar com a Takeizi pelo WhatsApp">
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  </a>
 
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-3 col-12">
-                    <div class="single-footer f-contact">
-                        <h5>Contato</h5>
-                        <div class="contact-info">
-                            R. José Francisco Pereira, 33 - Jardim Neman Sahyun
-                            <br>
-                            Londrina - PR, 86041-277
-                        </div>
-                            <div class="mt-4">
-                                <span class="d-block">
-                                    <a href="tel:+55-43-99926-4495">+55 (43) 99926-4495</a>
-                                </span>
-
-                                <span class="d-block">
-                                    <a href="mailto:atendimento@takeizi.com.br">atendimento@takeizi.com.br</a>
-                                </span>
-                            </div>
-
-
-                        <ul class="footer-social">
-                            <li>
-                                <a href="https://www.instagram.com/takeizii/" target="_blank"
-                                    rel="noopener noreferrer"><i class="lni lni-instagram-filled"></i>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="https://www.facebook.com/takeizii/" target="_blank" rel="noopener noreferrer">
-                                    <i class="lni lni-facebook-filled"></i>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="https://www.linkedin.com/company/takeizi" target="_blank"
-                                    rel="noopener noreferrer">
-                                    <i class="lni lni-linkedin-original"></i>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="https://api.whatsapp.com/send?phone=5543999264495&text=Ol%C3%A1,%20gostaria%20de%20fazer%20um%20or%C3%A7amento."
-                                    target="_blank" rel="noopener noreferrer">
-                                    <i class="lni lni-whatsapp"></i>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <strong class="copyright">&copy; <span class="currentYear"></span> Takeizi - Todos os direitos reservados</strong>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-        crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
-        integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"
-        integrity="sha512-uto9mlQzrs59VwILcLiRYeLKPPbS/bT71da/OEBYEwcdNUk8jYIy+D176RYoop1Da+f9mvkYrmj5MCLZWEtQuA=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/3.3.2/jquery-migrate.min.js"
-        integrity="sha512-3fMsI1vtU2e/tVxZORSEeuMhXnT9By80xlmXlsOku7hNwZSHJjwcOBpmy+uu+fyWwGCLkMvdVbHkeoXdAzBv+w=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-    <script src="active.js"></script>
-    <script src="index.js"></script>
-    <script src="magnific-popup.js"></script>
-    <script src="slicknav.min.js"></script>
-    <script src="waypoints.min.js"></script>
-    <script src="wow.min.js"></script>
-    <script src="scrollup.js"></script>
-    <script src="onepage-nav.min.js"></script>
-    <script src="easing.js"></script>
-    <script src="steller.js"></script>
-    <script src="owl-carousel.js"></script>
-    <script src="popper.min.js"></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
-
 </html>
