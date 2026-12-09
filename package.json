@@ -4,6 +4,10 @@
   "private": true,
   "description": "Site institucional da Takeizi (HTML, CSS e JS estáticos, sem dependências).",
   "scripts": {
-    "build": "node build.mjs"
+    "build": "node build.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

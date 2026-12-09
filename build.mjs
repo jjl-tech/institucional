@@ -3,7 +3,9 @@
 import { copyFileSync, mkdirSync, readdirSync, rmSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
-const publicos = ['index.html', 'privacidade.html', 'assets', 'robots.txt', 'sitemap.xml'];
+// A chave do IndexNow é o arquivo <32 caracteres hex>.txt na raiz (ver scripts/indexnow.mjs).
+const chaveIndexNow = readdirSync('.').filter((nome) => /^[a-f0-9]{32}\.txt$/.test(nome));
+const publicos = ['index.html', 'privacidade.html', 'assets', 'robots.txt', 'sitemap.xml', 'llms.txt', ...chaveIndexNow];
 
 function copiar(origem, destino) {
   if (statSync(origem).isDirectory()) {

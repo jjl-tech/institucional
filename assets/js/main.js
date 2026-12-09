@@ -225,23 +225,6 @@
     el.textContent = String(new Date().getFullYear());
   });
 
-  /* ---------- Fotos opcionais ----------
-     Cada elemento com data-photo só mostra a imagem se o arquivo existir.
-     Assim basta salvar a foto em assets/img/fotos/ com o nome indicado. */
-  document.querySelectorAll('[data-photo]').forEach(function (slot) {
-    var img = new Image();
-    img.onload = function () {
-      img.alt = slot.getAttribute('data-alt') || '';
-      img.decoding = 'async';
-      if (slot.getAttribute('data-pos')) img.style.objectPosition = slot.getAttribute('data-pos');
-      slot.appendChild(img);
-      slot.classList.add('has-photo');
-      var host = slot.closest('.example, .process-layout, .mock-stage, .site-hero, .seg');
-      if (host) host.classList.add('with-photo');
-    };
-    img.src = slot.getAttribute('data-photo');
-  });
-
   /* ---------- Formulário de contato ---------- */
   var form = document.getElementById('form-contato');
   if (!form) return;

@@ -1,13 +1,19 @@
 # Novo site Takeizi
 
-Site estático (HTML, CSS e JS puros, sem dependências). Abra `index.html` no navegador ou publique a pasta inteira em qualquer hospedagem.
+Site estático (HTML, CSS e JS puros, sem dependências), publicado na Vercel a partir da branch `main`.
+`npm run build` copia os arquivos públicos para `dist/`. Para ver localmente com os links funcionando
+(`/privacidade`, fontes), sirva a pasta: `npm run build && npx serve dist`.
 
 ```
-index.html
+index.html              página inicial (inclui os dados estruturados JSON-LD no <head>)
+privacidade.html        política de privacidade (publicada em /privacidade)
 assets/css/styles.css   cores, tipografia e layout
-assets/js/main.js       menu mobile, animações, fotos opcionais e formulário
-assets/img/             logo e favicon (vindos do site atual)
-assets/img/fotos/       fotos opcionais (ver abaixo)
+assets/js/main.js       menu mobile, animações, carrosséis, aviso de cookies e formulário
+assets/fonts/           Inter e Quicksand servidas pelo próprio site (WOFF2)
+assets/img/             logo, favicon, imagem de compartilhamento e fotos (WebP)
+llms.txt                resumo do site para assistentes de IA
+<32 hex>.txt            chave do IndexNow (não renomear)
+scripts/indexnow.mjs    avisa o Bing das URLs do sitemap
 ```
 
 ## Estrutura da página
@@ -21,40 +27,30 @@ Segmentos · Formatos (diagnóstico gratuito, consultoria, piloto, projeto compl
 - Faixas em degradê, como no site atual.
 - Padrão das seções: etiqueta com traço azul, título grande alinhado à esquerda e números grandes preenchidos em azul (01, 02, 03...).
 
-## Fotos opcionais
-Basta salvar o arquivo em `assets/img/fotos/` com o nome exato abaixo: ele aparece sozinho. Sem o arquivo, o espaço fica oculto.
-As fotos atuais foram geradas no Google Flow em formato vertical (9:16) e otimizadas para 960 × 1720 px (130–190 KB cada).
-Os originais em alta resolução estão em `../takeizi-fotos-originais/` (fora da pasta do site; não precisam ser publicados).
-No computador as fotos ficam ao lado do conteúdo; no celular viram uma faixa horizontal. O ponto de foco de cada recorte
-é definido em `data-pos` no `index.html` (ex.: `data-pos="53% 42%"` = horizontal, vertical).
-Para trocar uma foto, use de preferência o mesmo formato vertical, com até ~300 KB.
+## Fotos
+As fotos ficam no HTML como `<img loading="lazy">` em WebP, com largura e altura declaradas (o navegador só baixa
+quando a foto está perto de aparecer). Para trocar uma foto, gere o WebP com o mesmo nome e substitua o arquivo:
 
-| Arquivo | Onde aparece |
-|---|---|
-| `processo-reuniao.jpg` | Seção "Como funciona", ao lado das 4 etapas (acima delas no celular) |
-| `exemplo-distribuidora.jpg` | Topo do card "Distribuidora" |
-| `exemplo-escritorio.jpg` | Topo do card "Escritório de serviços" |
-| `exemplo-loja-online.jpg` | Topo do card "Loja com vendas online" |
-| `exemplo-servicos.jpg` | Topo do card "Prestador de serviços" |
+```bash
+# fotos verticais (assets/img/fotos/): versão grande e versão de 480 px
+cwebp -q 74 -m 6 -sharp_yuv -resize 960 0 original.jpg -o assets/img/fotos/NOME.webp
+cwebp -q 74 -m 6 -sharp_yuv -resize 480 0 original.jpg -o assets/img/fotos/NOME-480.webp
+# segmentos (600 px) e produtos (400 px)
+cwebp -q 72 -m 6 -sharp_yuv -resize 600 0 original.jpg -o assets/img/segmentos/NOME.webp
+```
 
-Se decidir não usar alguma foto, apague o elemento com `data-photo` correspondente no `index.html`.
+Para uma foto nova, copie um `<img>` vizinho no `index.html` e ajuste `src`, `srcset`, `width`, `height` e `alt`.
+O ponto de foco do recorte fica em `style="object-position: X% Y%"`.
+Os originais em alta resolução estão em `../takeizi-fotos-originais/` (fora do site).
 
-### Fotos dentro das telas da seção "Soluções" (`assets/img/mockups/`)
-Mesmo funcionamento: sem o arquivo, a tela ilustrativa aparece sozinha, sem foto.
-
-| Arquivo | Onde aparece | Formato |
-|---|---|---|
-| `diagnostico-mesa.jpg` | Atrás do relatório no bloco "Consultoria e diagnóstico" | 16:9 |
-| `integracao-estoque.jpg` | Atrás das ferramentas no bloco "Integrações" | 16:9 |
-| `loja-banner.jpg` | Banner da loja no bloco "Lojas virtuais" | 16:9 |
-| `produto-1.jpg` a `produto-4.jpg` | Vitrine do bloco "Lojas virtuais" (frasco, kit presente, caneca, caderno) | 1:1 (ou 16:9) |
-
-Para reduzir o peso, deixe cada uma com ~800 px de largura (miniaturas: ~300 px).
-
-### Fotos da seção "Segmentos" (`assets/img/segmentos/`)
-Mesmo funcionamento: sem o arquivo, o card aparece em azul com ícone. Nomes: `clinicas`, `distribuidoras`, `industrias`,
-`imobiliarias`, `lojas`, `hospitais`, `contabilidade`, `advocacia`, `servicos`, `restaurantes`, `franquias` (todos `.jpg`, vertical).
-Os prompts para o Google Flow estão em `../prompts-segmentos.md` (fora da pasta do site).
+## SEO, GEO e IndexNow
+- **Título, descrição e compartilhamento**: no `<head>` de cada página. A imagem de compartilhamento é `assets/img/og-takeizi.jpg` (1200×630).
+- **Dados estruturados**: o bloco JSON-LD no `<head>` do `index.html` descreve a empresa, o site e as perguntas frequentes.
+  Ao mudar uma pergunta ou resposta na seção `#duvidas`, mude também no JSON-LD (precisam ser iguais) e no `llms.txt`.
+- **llms.txt**: resumo em texto para assistentes de IA. Atualize quando mudar serviços, formatos ou contato.
+- **Sitemap**: `sitemap.xml`; atualize o `<lastmod>` quando o conteúdo mudar.
+- **IndexNow (Bing)**: a GitHub Action `.github/workflows/indexnow.yml` roda `npm run indexnow` a cada deploy de produção
+  que dá certo. Para rodar à mão: `npm run indexnow` (ou `npm run indexnow -- --dry-run` para só ver o envio).
 
 ## O que falta fornecer ou confirmar
 1. **Foto da equipe (opcional)**: a seção "Sobre" usa um cartão da marca (+7 anos e a trajetória). Se um dia tiver uma foto real da equipe ou do escritório, ela pode substituir o cartão. Não use foto gerada por IA para representar a equipe.
@@ -63,4 +59,4 @@ Os prompts para o Google Flow estão em `../prompts-segmentos.md` (fora da pasta
 4. **Formulário**: hoje ele abre o WhatsApp com a mensagem pronta. Para receber por e-mail/CRM, ligue a um serviço de formulários em `assets/js/main.js`.
 5. **Política de Privacidade** e CNPJ: há comentários indicando onde colocar os links no formulário e no rodapé.
 6. **Métricas**: Google Analytics (G-Z56WJ7XMXF) e Microsoft Clarity (fvwyfd58kq) já estão no `<head>` e só carregam após o "Aceitar" do aviso de cookies (não carregam em localhost). A Política de Privacidade está em `privacidade.html` (linkada no aviso, no formulário e no rodapé). Falta incluir razão social e CNPJ e pedir revisão de um advogado.
-7. **Imagem de compartilhamento** (og:image 1200×630) atualizada com o novo posicionamento.
+7. **Imagem de compartilhamento**: feita em `assets/img/og-takeizi.jpg`. Troque se quiser uma versão com foto ou outra arte.

@@ -1,0 +1,25 @@
+# Avisa o Bing (IndexNow) depois de cada deploy de produção da Vercel que dá certo.
+# A Vercel cria um "deployment" no GitHub para cada deploy; este workflow reage ao status dele.
+name: IndexNow
+
+on:
+  deployment_status:
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    # Só produção do projeto takeizi (ignora previews e outros projetos ligados a este repo).
+    if: >-
+      github.event.deployment_status.state == 'success' &&
+      startsWith(github.event.deployment.environment, 'Production') &&
+      !contains(github.event.deployment.environment, 'institucional')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/indexnow.mjs
